@@ -31,12 +31,26 @@ def home(): return render_template_string('''<!doctype html><html lang="zh"><met
 @app.post('/plan')
 def plan():
     password=os.getenv('APP_PASSWORD','')
-    if not password or not secrets.compare_digest(request.form.get('password',''),password): return jsonify(error='访问口令错误或服务尚未配置'),403
+    if not password or not secrets.compare_digest(request.form.get('password','').encode('utf-8'),password.encode('utf-8')): return jsonify(error='访问口令错误或服务尚未配置'),403
     if not os.getenv('OPENAI_API_KEY'): return jsonify(error='尚未配置模型接口'),503
     photo=request.files.get('photo')
     if not photo or photo.mimetype not in ('image/jpeg','image/png','image/webp'): return jsonify(error='请上传有效原照'),400
     import base64
-    data=base64.b64encode(photo.read()).decode()
+    raw = photo.read()
+    from io import BytesIO
+    from PIL import Image
+    try:
+        with Image.open(BytesIO(raw)) as uploaded:
+            if (uploaded.format not in ('JPEG', 'PNG', 'WEBP') or
+                    Image.MIME.get(uploaded.format) != photo.mimetype or
+                    uploaded.width * uploaded.height > 25000000):
+                return jsonify(error='Invalid image format or dimensions'), 400
+            uploaded.verify()
+        with Image.open(BytesIO(raw)) as uploaded:
+            uploaded.load()
+    except (OSError, ValueError, SyntaxError, Image.DecompressionBombError):
+        return jsonify(error='Invalid photo'), 400
+    data=base64.b64encode(raw).decode()
     profile={k:request.form.get(k,'')[:200] for k in ('city','gender','height','weight','budget','season','style')}
     try:
         result=OpenAI(timeout=90,max_retries=0).responses.create(model=os.getenv('TEXT_MODEL','gpt-4.1-mini'),instructions=RULES+'\n本接口仅进行初步方案研究，不执行商品核验、生图或终审。不得声称已通过，未知字段明确标注，禁止编造商品链接。',input=[{'role':'user','content':[{'type':'input_text','text':json.dumps(profile,ensure_ascii=False)},{'type':'input_image','image_url':f'data:{photo.mimetype};base64,{data}'}]}],store=False)
