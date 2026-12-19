@@ -1,0 +1,152 @@
+{
+  "status": "非排名，不赋予选款资格",
+  "records": [
+    {
+      "name": "秦磊",
+      "existing": {},
+      "evidence": [
+        "A/趋势男装"
+      ],
+      "identity": "观察，逐款另核"
+    },
+    {
+      "name": "南乙",
+      "existing": {},
+      "evidence": [
+        "A/趋势男装"
+      ],
+      "identity": "观察，逐款另核"
+    },
+    {
+      "name": "JY GTAL",
+      "existing": {},
+      "evidence": [
+        "A/趋势男装"
+      ],
+      "identity": "观察，逐款另核"
+    },
+    {
+      "name": "AP",
+      "existing": {},
+      "evidence": [
+        "A/趋势女装"
+      ],
+      "identity": "短名，按来源消歧，不自动关联"
+    },
+    {
+      "name": "野兽小姐",
+      "existing": {},
+      "evidence": [
+        "A/趋势女装"
+      ],
+      "identity": "观察，逐款另核"
+    },
+    {
+      "name": "WIEI",
+      "existing": {},
+      "evidence": [
+        "A/趋势女装"
+      ],
+      "identity": "观察，逐款另核"
+    },
+    {
+      "name": "之禾",
+      "existing": {
+        "之禾 ICICLE": [
+          1,
+          9,
+          11,
+          12,
+          14,
+          18,
+          21,
+          24,
+          37
+        ],
+        "Icicle 之禾": [
+          9
+        ]
+      },
+      "evidence": [
+        "B/服饰总榜"
+      ],
+      "identity": "观察，逐款另核"
+    },
+    {
+      "name": "裘真",
+      "existing": {},
+      "evidence": [
+        "B/服饰总榜"
+      ],
+      "identity": "观察，逐款另核"
+    },
+    {
+      "name": "朗姿",
+      "existing": {},
+      "evidence": [
+        "B/服饰总榜"
+      ],
+      "identity": "观察，逐款另核"
+    },
+    {
+      "name": "PANE",
+      "existing": {},
+      "evidence": [
+        "B/男女鞋"
+      ],
+      "identity": "观察，逐款另核"
+    },
+    {
+      "name": "GOODBAI",
+      "existing": {},
+      "evidence": [
+        "B/男女鞋"
+      ],
+      "identity": "观察，逐款另核"
+    },
+    {
+      "name": "鸭鸭",
+      "existing": {},
+      "evidence": [
+        "A/时尚男装"
+      ],
+      "identity": "观察，逐款另核"
+    },
+    {
+      "name": "雪中飞",
+      "existing": {},
+      "evidence": [
+        "A/时尚女装"
+      ],
+      "identity": "观察，逐款另核"
+    },
+    {
+      "name": "坦博尔",
+      "existing": {},
+      "evidence": [
+        "A/时尚女装"
+      ],
+      "identity": "观察，逐款另核"
+    },
+    {
+      "name": "骆驼",
+      "existing": {},
+      "evidence": [
+        "A/户外服饰"
+      ],
+      "identity": "观察，逐款另核"
+    },
+    {
+      "name": "伯希和",
+      "existing": {
+        "伯希和 PELLIOT": [
+          10
+        ]
+      },
+      "evidence": [
+        "A/户外服饰"
+      ],
+      "identity": "观察，逐款另核"
+    }
+  ]
+}

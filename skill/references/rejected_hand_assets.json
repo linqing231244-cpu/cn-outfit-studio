@@ -1,0 +1,10 @@
+{
+  "reason": "已确认的负例：手绘轮廓裁窄手指、指尖弯折与指腹轮廓改变，并用内部最近像素填边。不能作为已核原手素材复用。",
+  "assets": [
+    {"name": "precise-visible-hand-alpha.png", "sha256": "80d0a7b34a4919b9541c62391072323e91439d3db584a838650d2bc39f54dcdc"},
+    {"name": "precise-hand-foreground.png", "sha256": "71e7e9037208e3b9b5478f363b2b4c1699c1580edb91726fa30b59a5e8fb88b7"},
+    {"name": "final-visible-original-hand-alpha.png", "sha256": "36df2a5aef945a0354000c0147f0aefeb71c501ee4e8507250655ab1652d6795"},
+    {"name": "look09-hand-alpha.png", "sha256": "88949b8feb9ac29870a616ce111d5a546fa89e5cd8f2c1e099f651318f9b4758"},
+    {"name": "look07-hand-alpha.png", "sha256": "2afca123642d20ead8948756a4f071a21c960b3cc637884627f227665850f03d"}
+  ]
+}

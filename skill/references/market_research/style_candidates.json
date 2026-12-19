@@ -1,0 +1,201 @@
+{
+  "status": "研究候选，优先级不是热度",
+  "parents": {
+    "14": {
+      "aliases": [
+        "Cleanfit"
+      ],
+      "boundary": "合体简洁优先。柔化宽松西装主导转37，专业装备主导转10，运动套装主导转42。",
+      "facets": [
+        {
+          "name": "Winter Cleanfit",
+          "meaning": "冬季保暖极简",
+          "related": []
+        },
+        {
+          "name": "Vintage Cleanfit",
+          "meaning": "复古牛仔极简",
+          "related": [
+            45
+          ]
+        },
+        {
+          "name": "Soft Cleanfit",
+          "meaning": "柔软垂感极简",
+          "related": [
+            37
+          ]
+        },
+        {
+          "name": "Urban Cleanfit",
+          "meaning": "都市轻机能",
+          "related": [
+            33
+          ]
+        },
+        {
+          "name": "Color Cleanfit",
+          "meaning": "局部色彩极简",
+          "related": []
+        },
+        {
+          "name": "Sport Cleanfit",
+          "meaning": "运动极简",
+          "related": [
+            42
+          ]
+        }
+      ]
+    },
+    "11": {
+      "boundary": "核面料、剪裁、比例、工艺、色彩、品牌语言及全套。需常春藤或马术等母表识别点，无符号的意式质感转12。标题老钱风、静奢、贵气、高级感均非证据。",
+      "facets": [
+        {
+          "name": "意式静奢",
+          "related": [
+            12
+          ]
+        },
+        {
+          "name": "英伦传承",
+          "related": [
+            40
+          ]
+        },
+        {
+          "name": "松弛静奢",
+          "related": [
+            12,
+            21
+          ]
+        },
+        {
+          "name": "都市老钱",
+          "related": [
+            39
+          ]
+        },
+        {
+          "name": "运动老钱",
+          "related": [
+            36
+          ]
+        },
+        {
+          "name": "度假静奢",
+          "related": [
+            62
+          ]
+        },
+        {
+          "name": "冬日静奢",
+          "related": [
+            12
+          ]
+        }
+      ]
+    }
+  },
+  "watch": [
+    {
+      "name": "城市轻户外",
+      "priority": "P0",
+      "related": [
+        10,
+        33
+      ],
+      "description": "通勤与轻徒步可切换，功能细节从简",
+      "elements": [
+        "软壳夹克",
+        "轻量羽绒服",
+        "功能夹克",
+        "直筒工装裤",
+        "软壳裤",
+        "轻徒步鞋",
+        "越野跑鞋"
+      ],
+      "colors": [
+        "深灰",
+        "黑色",
+        "橄榄绿",
+        "卡其"
+      ]
+    },
+    {
+      "name": "繁荣主义",
+      "priority": "P1",
+      "related": [],
+      "description": "热度待核，局部繁复与丰富叠穿",
+      "elements": [
+        "丝绒",
+        "粗花呢",
+        "提花",
+        "刺绣",
+        "流苏",
+        "亮片",
+        "设计型配饰"
+      ],
+      "colors": []
+    },
+    {
+      "name": "古早韩系",
+      "priority": "P1",
+      "related": [
+        8,
+        15
+      ],
+      "description": "观察千禧韩系、冷都女、复古少女感",
+      "elements": [
+        "短款针织开衫",
+        "复古夹克",
+        "低腰直筒裤",
+        "微喇裤",
+        "复古运动鞋",
+        "圆头皮鞋"
+      ],
+      "colors": []
+    },
+    {
+      "name": "懒富风",
+      "priority": "P1",
+      "related": [
+        21,
+        12
+      ],
+      "description": "复用21，刻意随性松量和不拘整饰。松弛静奢仍保留精确肩线、克制余量与收整裤脚。",
+      "elements": [],
+      "colors": []
+    },
+    {
+      "name": "现代新中式",
+      "priority": "P2",
+      "related": [
+        9
+      ],
+      "description": "复用9，现代廓形配少量中式细节",
+      "elements": [],
+      "colors": []
+    },
+    {
+      "name": "高智感",
+      "priority": "P2",
+      "related": [
+        19
+      ],
+      "description": "对照19，强调理性结构，不能仅凭眼镜归类",
+      "elements": [],
+      "colors": []
+    }
+  ],
+  "tags": {
+    "低饱和多巴胺": "配色A",
+    "柔光渐变色": "配色C",
+    "静奢混搭": "跨风格搭配"
+  },
+  "aliases": {
+    "千禧韩系": "古早韩系",
+    "冷都女": "古早韩系",
+    "复古少女感": "古早韩系",
+    "柔光渐变": "柔光渐变色"
+  }
+}

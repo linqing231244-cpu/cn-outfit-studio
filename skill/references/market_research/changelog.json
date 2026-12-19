@@ -1,0 +1,46 @@
+[
+  {
+    "issue": "2026-W51-001",
+    "date": "2026-12-20",
+    "version": "1.2",
+    "previous_market_version": null,
+    "base": "V9.0",
+    "supersedes": [
+      "V1.0",
+      "V1.1"
+    ],
+    "modified": {
+      "SKILL.md": "先核人，再定造型第2项后仅追加研究入口"
+    },
+    "added": [
+      "references/market_research/README.md",
+      "references/market_research/brand_watchlist.json",
+      "references/market_research/changelog.json",
+      "references/market_research/color_palettes.json",
+      "references/market_research/fabric_catalog.json",
+      "references/market_research/outfit_formulas.json",
+      "references/market_research/product_candidates.json",
+      "references/market_research/sales_rankings.json",
+      "references/market_research/sources.json",
+      "references/market_research/style_candidates.json",
+      "references/market_research/trend_index.json",
+      "references/market_research/verified_products.json",
+      "references/market_research/weekly_reports/2026-W51-001.md",
+      "scripts/market.py",
+      "scripts/market_test.py"
+    ],
+    "retained": [
+      "其他46份文件逐字保留",
+      "63风格与三色彩维度",
+      "品牌表、G四榜及扩展",
+      "执行、预算、交付及质检门禁"
+    ],
+    "watch": [
+      "6个研究方向",
+      "16个品牌"
+    ],
+    "retired": [],
+    "new_verified_products": 0,
+    "new_sales_ranked": 0
+  }
+]

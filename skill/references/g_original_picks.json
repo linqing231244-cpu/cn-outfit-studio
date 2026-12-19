@@ -1,0 +1,290 @@
+{
+  "edition": "2026-12-19.1",
+  "title": "G 原榜主选示例",
+  "groups": [
+    {
+      "id": "P1",
+      "name": "男装",
+      "description": "优先看裤侧线、袖臂和前片的变化。",
+      "items": [
+        {
+          "id": "P1A",
+          "gender": "unisex",
+          "board": "apparel",
+          "brand": "Lemaire",
+          "model": "Twisted Belted Pants LD1055 BK999",
+          "type": "扭缝弧形牛仔裤",
+          "near": 14,
+          "delta": "侧缝向前旋转，裤腿从直线变成弧线，深色也看得出轮廓",
+          "uses": [
+            "短外套配窄口皮靴，露出侧缝",
+            "细针织配薄底鞋，裤脚只留一折"
+          ],
+          "risk": "厚牛仔和自带腰带在腹部容易叠厚",
+          "source": "https://www.lemaire.fr/products/twisted-belted-pants-unisex-bk999-black-ld1055"
+        },
+        {
+          "id": "P1B",
+          "gender": "men",
+          "board": "apparel",
+          "brand": "Moncler",
+          "model": "L20919B00011M4281999",
+          "type": "绗缝拼针织开衫",
+          "near": 10,
+          "delta": "羽绒绗缝集中在前身，罗纹针织保留袖臂线条",
+          "uses": [
+            "翻领大衣敞穿露出绗缝",
+            "单穿配微锥长裤，保留针织袖"
+          ],
+          "risk": "胸腹较厚时先看前片蓬量和拉链余量",
+          "source": "https://www.moncler.com/en-us/men/ready-to-wear/sweaters-and-cardigans/wool-and-cashmere-blend-padded-zip-up-cardigan-black-L20919B00011M4281999.html"
+        },
+        {
+          "id": "P1C",
+          "gender": "men",
+          "board": "apparel",
+          "brand": "Issey Miyake",
+          "model": "HOMME PLISSÉ HP00JF4511501",
+          "type": "压褶锥形长裤",
+          "near": 42,
+          "delta": "锥形裤用细密压褶取代运动裤侧条与束脚",
+          "uses": [
+            "短款绒面夹克配素色便鞋",
+            "衬衫式外套配低帮帆布鞋"
+          ],
+          "risk": "先看膝部褶量和裤脚堆积",
+          "source": "https://uk.isseymiyake.com/products/basics-sporty-tapered-pleated-trousers-black"
+        },
+        {
+          "id": "P1D",
+          "gender": "men",
+          "board": "apparel",
+          "brand": "Louis Vuitton",
+          "model": "1ALOFD",
+          "type": "双面羊毛混纺夹克",
+          "near": 11,
+          "delta": "一面是深棕素底胸章，一面是满幅提花，同一廓形能改变图案密度",
+          "uses": [
+            "深棕面朝外搭石灰色褶裤",
+            "提花面朝外搭纯色针织和深色裤"
+          ],
+          "risk": "用哪面要提前定，单靠标志不能算整套创新",
+          "source": "https://us.louisvuitton.com/eng-us/products/lv-signature-reversible-double-face-blouson-HXB42WK9H/1ALOFD"
+        }
+      ]
+    },
+    {
+      "id": "P2",
+      "name": "女装",
+      "description": "优先看围裹线、褶向和下摆的动态。",
+      "items": [
+        {
+          "id": "P2A",
+          "gender": "women",
+          "board": "apparel",
+          "brand": "Toteme",
+          "model": "Embroidered Scarf Jacket Dark Grey",
+          "type": "连围巾毛毡夹克",
+          "near": 12,
+          "delta": "围巾与外套连为一体，边缘刺绣沿领口垂下",
+          "uses": [
+            "窄直裙配低筒靴，围巾顺垂",
+            "深色直裤配窄头鞋，围巾单绕"
+          ],
+          "risk": "厚毡宽廓形不再叠厚领",
+          "source": "https://toteme.com/en-us/products/embroidered-scarf-jacket-dark-grey-melange"
+        },
+        {
+          "id": "P2B",
+          "gender": "women",
+          "board": "apparel",
+          "brand": "Issey Miyake",
+          "model": "IM68FJ1017802",
+          "type": "斜摆压褶上衣",
+          "near": 57,
+          "delta": "不对称袖口与斜向底边把重心引向一侧",
+          "uses": [
+            "配平整直筒裤，留出斜摆",
+            "搭窄长裙和简洁凉鞋"
+          ],
+          "risk": "避免斜摆刚好卡在胯部最宽处",
+          "source": "https://uk.isseymiyake.com/products/unfurling-pleats-top-dark-navy"
+        },
+        {
+          "id": "P2C",
+          "gender": "women",
+          "board": "apparel",
+          "brand": "Alaïa",
+          "model": "AA9J2574K217D995",
+          "type": "管状针织流苏半裙",
+          "near": 26,
+          "delta": "上段保持直身，下段改用长流苏形成移动的边线",
+          "uses": [
+            "配素面短衫和轻便平底鞋",
+            "短皮夹克配简洁踝靴"
+          ],
+          "risk": "检查流苏下的遮盖范围和步幅",
+          "source": "https://www.maison-alaia.com/en-us/product/skirts/fringed-tube-skirt-AA9J2574K217D995.html"
+        },
+        {
+          "id": "P2D",
+          "gender": "women",
+          "board": "apparel",
+          "brand": "Proenza Schouler",
+          "model": "Zafira Dress White",
+          "type": "侧褶斜摆棉质连衣裙",
+          "near": 1,
+          "delta": "胸前垂褶、单侧抽褶与不对称裙摆改变素色连衣裙的直线",
+          "uses": [
+            "平底凉鞋配短肩带包",
+            "加短款直肩外套和低跟鞋"
+          ],
+          "risk": "贴身浅色先查透度和侧缝张力，页面为售罄参考",
+          "source": "https://www.proenzaschouler.com/products/zafira-dress-in-mercerized-cotton-jersey-white"
+        }
+      ]
+    },
+    {
+      "id": "P3",
+      "name": "鞋包",
+      "description": "鞋口和裤脚一起比较，包体按真实落点判断。",
+      "items": [
+        {
+          "id": "P3A",
+          "gender": "men",
+          "board": "shoes_bags",
+          "brand": "Paraboot",
+          "model": "Michael Smooth Black / Black Hair",
+          "type": "光皮拼毛面德比鞋",
+          "near": 40,
+          "delta": "同一黑色用光滑皮面和毛面分出质感，保留厚实橡胶底",
+          "uses": [
+            "配灰色斜纹裤露出鞋面",
+            "配深色弧形裤和薄针织"
+          ],
+          "risk": "裤脚太长会盖住主要拼接，毛面避泥水",
+          "source": "https://www.paraboot.com/en/men/derbies/michael-marche-noire-lisse-et-poils-noir-2/"
+        },
+        {
+          "id": "P3B",
+          "gender": "women",
+          "board": "shoes_bags",
+          "brand": "Prada",
+          "model": "1T255M_3LJS_F0002_F_G055",
+          "type": "可拆袋厚底系带靴",
+          "near": 33,
+          "delta": "小袋可拆，皮面与尼龙形成硬软对比，让靴筒改变脚踝量感",
+          "uses": [
+            "拆袋配窄直长裤",
+            "保留侧袋配短外套和收口裤"
+          ],
+          "risk": "靴筒与裤口不能叠挤，先核具体尺码",
+          "source": "https://www.prada.com/ww/en/p/monolith-leather-and-re-nylon-combat-boots-with-pouch/1T255M_3LJS_F0002_F_G055"
+        },
+        {
+          "id": "P3C",
+          "gender": "shared",
+          "board": "shoes_bags",
+          "brand": "Loewe",
+          "model": "Puzzle Fold Medium A657G50X01-2150",
+          "type": "几何折叠托特包",
+          "near": 39,
+          "delta": "几何折面替代公文包的硬边框，袋身可收平",
+          "uses": [
+            "简洁套装配中号折面包",
+            "轻外套和素色长裙配同一只包"
+          ],
+          "risk": "看包底落点与身体宽度，装满后重算体积",
+          "source": "https://www.loewe.com/usa/en/women/ss-womens-precollection/medium-puzzle-fold-tote-in-shiny-calfskin/A657G50X01-2150.html"
+        },
+        {
+          "id": "P3D",
+          "gender": "shared",
+          "board": "shoes_bags",
+          "brand": "Valextra",
+          "model": "Iside SGES0061028LOCPL99PD",
+          "type": "可调带两用腰包",
+          "near": 5,
+          "delta": "用结构化小包替代运动腰包，可在腰间或斜跨佩戴",
+          "uses": [
+            "短夹克外斜挎，包体移向侧腰",
+            "长衫外腰系，保留垂坠下摆"
+          ],
+          "risk": "避免包体压在腹部最凸处",
+          "source": "https://valextra.com/products/iside-belt-bag-sges0061028locpl99pd"
+        }
+      ]
+    },
+    {
+      "id": "P4",
+      "name": "珠宝腕表",
+      "description": "只有在领口、耳侧或腕部确实需要时才选。",
+      "items": [
+        {
+          "id": "P4A",
+          "gender": "shared",
+          "board": "jewelry_watch",
+          "brand": "Jaeger-LeCoultre",
+          "model": "Reverso Tribute Q3988482",
+          "type": "双面翻转腕表",
+          "near": 61,
+          "delta": "同一长方形表壳有两面表盘，可在不加饰物的情况下切换表面和时区",
+          "uses": [
+            "衬衫袖口露出一段窄表壳",
+            "针织袖口退至腕骨，保留表盘轮廓"
+          ],
+          "risk": "表壳长度与手腕宽度、袖口余量都要核实",
+          "source": "https://www.jaeger-lecoultre.com/us-en/watches/reverso/reverso-tribute/reverso-tribute-duoface-small-seconds-stainless-steel-q3988482"
+        },
+        {
+          "id": "P4B",
+          "gender": "shared",
+          "board": "jewelry_watch",
+          "brand": "Hermès",
+          "model": "Cape Cod W043653WW00",
+          "type": "双圈皮带腕表",
+          "near": 11,
+          "delta": "两圈皮带形成手镯式层次，替代手表加手链的组合",
+          "uses": [
+            "七分袖外套单戴",
+            "衬衫袖口挽一折，皮带呼应棕色细节"
+          ],
+          "risk": "先量腕围，短表带和紧袖口不强配",
+          "source": "https://www.hermes.com/us/en/product/cape-cod-watch-large-model-37mm-W043653WW00/"
+        },
+        {
+          "id": "P4C",
+          "gender": "shared",
+          "board": "jewelry_watch",
+          "brand": "Van Cleef & Arpels",
+          "model": "Frivole VCARP2DW00",
+          "type": "镜面花形夹式吊坠",
+          "near": 51,
+          "delta": "镜面心形花瓣形成集中的光面，代替分散的小珠点缀",
+          "uses": [
+            "深色素面连衣裙配单枚花形吊坠",
+            "哑面圆领针织配花形焦点"
+          ],
+          "risk": "确认尺寸、佩戴配件和实际反光，领口避免再加装饰",
+          "source": "https://www.vancleefarpels.com/us/en/collections/jewelry/flora/frivole/vcarp2dw00---frivole-clip-pendant-very-large-model.html"
+        },
+        {
+          "id": "P4D",
+          "gender": "shared",
+          "board": "jewelry_watch",
+          "brand": "Tiffany & Co.",
+          "model": "HardWear Large Link Sterling Silver",
+          "type": "大链节银耳环",
+          "near": 53,
+          "delta": "用立体链节的负空间代替小耳钉，提高脸侧线条的存在感",
+          "uses": [
+            "低领上衣配单组银饰",
+            "直肩衬衫敞开一扣，耳侧留空"
+          ],
+          "risk": "先核耳孔、重量偏好与镜腿间距",
+          "source": "https://www.tiffany.com/jewelry/earrings/tiffany-hardwear-sterling-silver-earrings-1151174581.html"
+        }
+      ]
+    }
+  ]
+}

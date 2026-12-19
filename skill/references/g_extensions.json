@@ -1,0 +1,501 @@
+{
+  "edition": "2026-12-19.1",
+  "title": "G 单品扩展榜",
+  "groups": [
+    {
+      "id": "X1",
+      "name": "可拆与双面外层",
+      "description": "看拆装、翻面后能否改变层次或质感。双面呢不等于能双面穿。",
+      "items": [
+        {
+          "id": "X1A",
+          "gender": "men",
+          "board": "apparel",
+          "brand": "Massimo Dutti",
+          "model": "2892/352",
+          "type": "可拆背心短大衣",
+          "near": 39,
+          "delta": "用同一件短外套调节中层厚度",
+          "uses": [
+            "通勤扣上背心配直筒裤",
+            "室内拆掉背心，配开领细针织"
+          ],
+          "risk": "两层门襟不要在腹部堆叠",
+          "source": "https://www.massimodutti.com/us/short-coat-with-detachable-vest-detail-l02892352?pelement=69540101"
+        },
+        {
+          "id": "X1B",
+          "gender": "men",
+          "board": "apparel",
+          "brand": "Barbour",
+          "model": "MFL0212SG71",
+          "type": "双面抓绒马甲",
+          "near": 40,
+          "delta": "用一件翻面背心切换表面质感",
+          "uses": [
+            "衬衫外层配毛料裤",
+            "周末配无帽卫衣和平底鞋"
+          ],
+          "risk": "确认实际露出哪一面和袋位",
+          "source": "https://www.barbour.com/us/reversible-fleece-gilet-MFL0212SG71.html"
+        },
+        {
+          "id": "X1C",
+          "gender": "women",
+          "board": "apparel",
+          "brand": "The North Face",
+          "model": "NF0A8DZZ",
+          "type": "Suzanne 三合一外套",
+          "near": 10,
+          "delta": "外壳和内胆可分开搭配",
+          "uses": [
+            "雨天单穿外壳配直筒裙",
+            "短途旅行合穿配深色长裤"
+          ],
+          "risk": "不能把三种穿法同时画在一件衣服上",
+          "source": "https://www.thenorthface.com/en-us/p/womens/womens-jackets-and-vests/womens-triclimates-299282/womens-suzanne-triclimate-20-NF0A8DZZ"
+        }
+      ]
+    },
+    {
+      "id": "X2",
+      "name": "针织与外套、衬衫结合",
+      "description": "保留两种品类的可见结构，避免把普通针织换一个名称。",
+      "items": [
+        {
+          "id": "X2A",
+          "gender": "men",
+          "board": "apparel",
+          "brand": "COS",
+          "model": "1361829001",
+          "type": "填充针织飞行员夹克",
+          "near": 14,
+          "delta": "把针织表面放到短夹克轮廓上",
+          "uses": [
+            "通勤配素色直筒西裤",
+            "周末搭薄圆领和斜纹裤"
+          ],
+          "risk": "检查罗纹下摆有没有卡在腹部",
+          "source": "https://www.cos.com/en-gb/men/menswear/coatsjackets/bomberjackets/product/padded-knitted-wool-bomber-jacket-black-1361829001"
+        },
+        {
+          "id": "X2B",
+          "gender": "men",
+          "board": "apparel",
+          "brand": "COS",
+          "model": "1368378001",
+          "type": "美利奴混纺开领针织衬衫",
+          "near": 1,
+          "delta": "开领和钮扣袖口搭配柔软针织面料",
+          "uses": [
+            "单穿配高腰褶裤",
+            "敞穿罩圆领背心和直筒裤"
+          ],
+          "risk": "胸袋、门襟与针织余量一并核对",
+          "source": "https://www.cos.com/ja-jp/men/menswear/shirts/product.merino-wool-blend-jersey-shirt-brown.1368378001"
+        },
+        {
+          "id": "X2C",
+          "gender": "women",
+          "board": "apparel",
+          "brand": "Barbour",
+          "model": "LKN1784CR31",
+          "type": "Hazelwood 拉链针织夹克",
+          "near": 8,
+          "delta": "绒感针织结合飞行员夹克结构",
+          "uses": [
+            "配直身长裙与短靴",
+            "周末配深色牛仔裤与便鞋"
+          ],
+          "risk": "不要再叠厚围巾和蓬袖",
+          "source": "https://www.barbour.com/us/hazelwood-zip-through-jumper-LKN1784CR31.html"
+        }
+      ]
+    },
+    {
+      "id": "X3",
+      "name": "立体裤型",
+      "description": "看省道、裤侧曲线和收口，宽松本身不构成入选理由。",
+      "items": [
+        {
+          "id": "X3A",
+          "gender": "men",
+          "board": "apparel",
+          "brand": "COS",
+          "model": "1364693002",
+          "type": "黑色桶形牛仔裤",
+          "near": 14,
+          "delta": "用弧形侧线取代惯用直筒线条",
+          "uses": [
+            "短翻领外套配薄底鞋",
+            "针织衬衫配系带皮鞋"
+          ],
+          "risk": "核实膝围、胯部和裤口收量",
+          "source": "https://www.cos.com/en-eu-e/men/menswear/jeans/barrelleg/product/denim-relaxed-fit-barrel-leg-trousers-black-1364693002"
+        },
+        {
+          "id": "X3B",
+          "gender": "men",
+          "board": "apparel",
+          "brand": "COS",
+          "model": "1362310001",
+          "type": "格纹法兰绒桶形裤",
+          "near": 35,
+          "delta": "格纹配立体褶量和收束裤脚",
+          "uses": [
+            "纯色短外套配德比鞋",
+            "轻量开衫配简洁运动鞋"
+          ],
+          "risk": "上衣不叠大格纹，试坐看前褶",
+          "source": "https://www.cos.com/en-us/men/menswear/trousers/relaxed-fit/barrelleg/product/wool-flannel-relaxed-fit-barrel-leg-trousers-slate-checked-1362310001"
+        },
+        {
+          "id": "X3C",
+          "gender": "women",
+          "board": "apparel",
+          "brand": "COS",
+          "model": "1353917001",
+          "type": "丝绉侧褶桶形长裤",
+          "near": 37,
+          "delta": "侧褶在柔软面料上形成弧度，脚踝有包扣",
+          "uses": [
+            "合体针织配平底鞋",
+            "短西装配低跟鞋"
+          ],
+          "risk": "扣合后的裤脚应不压脚背",
+          "source": "https://th.cos.com/th_en/1353917001.html"
+        }
+      ]
+    },
+    {
+      "id": "X4",
+      "name": "城市功能外套",
+      "description": "功能材料放进日常廓形，避免从头到脚照搬户外套装。",
+      "items": [
+        {
+          "id": "X4A",
+          "gender": "men",
+          "board": "apparel",
+          "brand": "Nanamica",
+          "model": "SS24 2L GORE-TEX Soutien Collar Coat",
+          "type": "插肩翻领防护大衣",
+          "near": 40,
+          "delta": "经典翻领和插肩配双层功能面料",
+          "uses": [
+            "上班配细针织和长裤",
+            "周末搭牛仔裤和简洁便鞋"
+          ],
+          "risk": "核对实际衣长和肩袖余量",
+          "source": "https://us.nanamica.com/blogs/style/nanamica-ss24-2l-gore-tex-soutien-collar-coat"
+        },
+        {
+          "id": "X4B",
+          "gender": "men",
+          "board": "apparel",
+          "brand": "Arc'teryx Veilance",
+          "model": "Monitor Down Coat 0799",
+          "type": "鱼尾轮廓羽绒大衣",
+          "near": 10,
+          "delta": "防护面料和羽绒藏在连续的长外轮廓中",
+          "uses": [
+            "寒冷通勤配薄毛衫和皮靴",
+            "冬季出行配直筒裤与防滑鞋"
+          ],
+          "risk": "只在保暖需求匹配时选，复核下摆位置",
+          "source": "https://arcteryx.com/us/en/shop/mens/monitor-down-coat-0799"
+        },
+        {
+          "id": "X4C",
+          "gender": "unisex",
+          "board": "apparel",
+          "brand": "Rains",
+          "model": "12020-01",
+          "type": "Long Jacket 鱼尾雨衣",
+          "near": 33,
+          "delta": "隐蔽通风结构与简洁鱼尾下摆",
+          "uses": [
+            "通勤配针织和锥形裤",
+            "雨天短途配直筒牛仔与耐湿鞋"
+          ],
+          "risk": "雨衣不代替保暖层",
+          "source": "https://us.rains.com/collections/raincoats/products/long-jacket-male?variant=50305184006384"
+        }
+      ]
+    },
+    {
+      "id": "X5",
+      "name": "围裹与不对称线条",
+      "description": "用衣物本身的斜线和垂坠改变视觉重心，减少额外装饰。",
+      "items": [
+        {
+          "id": "X5A",
+          "gender": "women",
+          "board": "apparel",
+          "brand": "COS",
+          "model": "1365299001",
+          "type": "围巾细节中长连衣裙",
+          "near": 2,
+          "delta": "以一体垂坠线代替碎花和外加丝巾",
+          "uses": [
+            "白天配平底鞋和短夹克",
+            "晚餐配细跟鞋与小包"
+          ],
+          "risk": "核对围巾走向，不凭空增加系结",
+          "source": "https://www.cos.com/ja-jp/women/womenswear/dresses/product.fluid-scarf-detail-midi-dress-black.1365299001"
+        },
+        {
+          "id": "X5B",
+          "gender": "women",
+          "board": "apparel",
+          "brand": "Massimo Dutti",
+          "model": "6408/712",
+          "type": "围巾细节短大衣",
+          "near": 12,
+          "delta": "将围巾与短外套的肩线合为一体",
+          "uses": [
+            "直筒裤配皮鞋",
+            "窄长裙配短靴"
+          ],
+          "risk": "避免颈部裹得过厚",
+          "source": "https://www.massimodutti.com/gb/short-coat-with-scarf-detail-l06408712?colorId=251"
+        },
+        {
+          "id": "X5C",
+          "gender": "women",
+          "board": "apparel",
+          "brand": "Theory",
+          "model": "P1011719",
+          "type": "双面羊毛羊绒不对称斗篷",
+          "near": 24,
+          "delta": "用可翻面的斜向下摆取代多件堆叠",
+          "uses": [
+            "衬衫配直筒裤",
+            "高领薄衫配长裙"
+          ],
+          "risk": "核对侧缝、手臂出口和翻面关系",
+          "source": "https://www.theory.com/women/cold-weather-accessories/reversible-draped-poncho-in-felted-wool-cashmere%C2%A0/P1011719_34Q.html"
+        }
+      ]
+    },
+    {
+      "id": "X6",
+      "name": "跨场合中间层",
+      "description": "用领口、门襟或收纳方式衔接不同外套。只有实际解决叠穿问题才入选。",
+      "items": [
+        {
+          "id": "X6A",
+          "gender": "men",
+          "board": "apparel",
+          "brand": "Massimo Dutti",
+          "model": "2627/880",
+          "type": "立领羊毛衬衫式外套",
+          "near": 6,
+          "delta": "立领与衬衫袖口减轻工装外层厚度",
+          "uses": [
+            "薄圆领外搭配深色西裤",
+            "换成休闲上装配牛仔裤"
+          ],
+          "risk": "翻盖袋不宜在胸腹处翘起",
+          "source": "https://www.massimodutti.com/us/stand-collar-overshirt--limited-edition-l02627880?pelement=68155748"
+        },
+        {
+          "id": "X6B",
+          "gender": "men",
+          "board": "apparel",
+          "brand": "Theory",
+          "model": "M0881729",
+          "type": "双向拉链立领美利奴开衫",
+          "near": 19,
+          "delta": "双向拉链能调整下摆开口与腰线",
+          "uses": [
+            "外套内穿配毛料长裤",
+            "单穿下端微开配直筒牛仔"
+          ],
+          "risk": "不能虚构拉链位置和衣长",
+          "source": "https://www.theory.com/men/mens-sweaters-and-cardigans/full-zip-sweater-in-merino-wool/M0881729.html"
+        },
+        {
+          "id": "X6C",
+          "gender": "women",
+          "board": "apparel",
+          "brand": "无印良品 MUJI",
+          "model": "BD13W26A",
+          "type": "便携无领羽绒夹克",
+          "near": 10,
+          "delta": "无领短层让出衬衫或外套领口",
+          "uses": [
+            "通勤放进宽松大衣内",
+            "周末单穿配薄高领和直筒裙"
+          ],
+          "risk": "核对外层容积，避免双层鼓包",
+          "source": "https://www.muji.us/products/lightweight-down-collarless-jacket-bd13w26a"
+        }
+      ]
+    },
+    {
+      "id": "X7",
+      "name": "跨场景鞋履",
+      "description": "先看鞋面与鞋底组合，再看裤口、重心和地面条件。",
+      "items": [
+        {
+          "id": "X7A",
+          "gender": "unisex",
+          "board": "shoes_bags",
+          "brand": "New Balance",
+          "model": "1906L U1906LAF",
+          "type": "运动底乐福鞋",
+          "near": 19,
+          "delta": "便士乐福鞋面配运动鞋底",
+          "uses": [
+            "配平整折线裤和短外套",
+            "配轻针织和九分斜纹裤"
+          ],
+          "risk": "不靠厚底拉高人物，鞋面以对应色款为准",
+          "source": "https://www.newbalance.com/pd/1906l/U1906LV1-51319-PMG-NA-PINK.html?dwvar_U1906LV1-51319-PMG-NA-PINK_style=U1906LAF"
+        },
+        {
+          "id": "X7B",
+          "gender": "men",
+          "board": "shoes_bags",
+          "brand": "Timberland",
+          "model": "TB030003214",
+          "type": "三孔齿底船鞋",
+          "near": 32,
+          "delta": "以厚纹橡胶底改变甲板鞋的轻薄比例",
+          "uses": [
+            "灯芯绒直筒裤配短外套",
+            "水洗牛仔裤配简洁开衫"
+          ],
+          "risk": "裤腿别盖住三孔系带",
+          "source": "https://www.timberland.com/en-us/p/men/footwear-10039/mens-timberland-authentics-3-eye-boat-shoe-TB030003214"
+        },
+        {
+          "id": "X7C",
+          "gender": "unisex",
+          "board": "shoes_bags",
+          "brand": "Salomon",
+          "model": "XT-6 GORE-TEX L45416900",
+          "type": "黑色越野结构运动鞋",
+          "near": 10,
+          "delta": "低对比鞋面给城市裤装保留越野鞋的结构线",
+          "uses": [
+            "雨天配直落长裤和翻领风衣",
+            "旅行配薄夹克与锥形裤"
+          ],
+          "risk": "同套不再堆战术背心和多袋裤",
+          "source": "https://www.salomon.com/en-us/product/xt-6-gore-tex-lg9333/L45416900"
+        }
+      ]
+    },
+    {
+      "id": "X8",
+      "name": "多种背法的包",
+      "description": "背法需能改变包体位置、比例或实际用途。",
+      "items": [
+        {
+          "id": "X8A",
+          "gender": "shared",
+          "board": "shoes_bags",
+          "brand": "Songmont 山下有松",
+          "model": "Luna Bag Onyx",
+          "type": "可变背法月牙包",
+          "near": 38,
+          "delta": "利用可调携带方式把同一弧形包体放到不同位置",
+          "uses": [
+            "通勤肩背配直身大衣",
+            "晚餐手提配连衣裙"
+          ],
+          "risk": "按选定背法核对肩带与手势",
+          "source": "https://songmontofficial.com/collections/all-bags/products/luna-bag-onyx"
+        },
+        {
+          "id": "X8B",
+          "gender": "shared",
+          "board": "shoes_bags",
+          "brand": "Coach",
+          "model": "Tabby 26 CH857-V5BLK",
+          "type": "双背带手袋",
+          "near": 15,
+          "delta": "可拆长短带切换手提、肩背和斜挎",
+          "uses": [
+            "短肩带配短夹克",
+            "长肩带配素色长裙"
+          ],
+          "risk": "不擅自添加第二条露出的肩带",
+          "source": "https://www.coach.com/products/tabby-shoulder-bag-26/CH857-V5BLK.html"
+        },
+        {
+          "id": "X8C",
+          "gender": "shared",
+          "board": "shoes_bags",
+          "brand": "Rains",
+          "model": "2 Way Tote Backpack Black",
+          "type": "托特双肩两用包",
+          "near": 33,
+          "delta": "提把与背带让同一包体在通勤和出行间切换",
+          "uses": [
+            "手提配简洁大衣",
+            "双肩背配短夹克"
+          ],
+          "risk": "原姿态无空手时不能强行改为手提",
+          "source": "https://us.rains.com/products/2-way-tote-backpack"
+        }
+      ]
+    },
+    {
+      "id": "X9",
+      "name": "模块与混材首饰",
+      "description": "从连接方式和材质对比看佩戴效果，结合领口和袖口留白。",
+      "items": [
+        {
+          "id": "X9A",
+          "gender": "shared",
+          "board": "jewelry_watch",
+          "brand": "Mejuri",
+          "model": "Base Chain Convertible Necklace",
+          "type": "可调链节项链",
+          "near": 53,
+          "delta": "调整链节改变项链落点",
+          "uses": [
+            "短链配开领衬衫",
+            "长链配素色针织"
+          ],
+          "risk": "不额外想象吊坠",
+          "source": "https://mejuri.com/products/base-chain-convertible-necklace"
+        },
+        {
+          "id": "X9B",
+          "gender": "shared",
+          "board": "jewelry_watch",
+          "brand": "Mejuri",
+          "model": "Stevie Hoop Links Mother of Pearl",
+          "type": "可换坠耳饰",
+          "near": 31,
+          "delta": "可替换的耳环连接件改变轮廓",
+          "uses": [
+            "简洁耳圈配西装",
+            "配方形挂件与露耳发型"
+          ],
+          "risk": "确认耳圈与挂件实际包含关系",
+          "source": "https://mejuri.com/de/de/products/stevie-hoop-links?Material=Mother+of+Pearl"
+        },
+        {
+          "id": "X9C",
+          "gender": "shared",
+          "board": "jewelry_watch",
+          "brand": "Chan Luu",
+          "model": "Sterling Silver Single Wrap Bracelet Black",
+          "type": "黑绳编织银手链",
+          "near": 26,
+          "delta": "银粒编入黑色绳体，保留材质对比并简化叠戴",
+          "uses": [
+            "短袖衬衫配单条手链",
+            "素色针织露出短段腕饰"
+          ],
+          "risk": "手腕被遮挡时不强行增加",
+          "source": "https://chanluu.com/products/sterling-silver-single-wrap-bracelet-black"
+        }
+      ]
+    }
+  ]
+}

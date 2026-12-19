@@ -1,0 +1,475 @@
+{
+  "types": {
+    "哈灵顿夹克": {
+      "category": "上装及外套",
+      "style_refs": [
+        14
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "箱型夹克": {
+      "category": "上装及外套",
+      "style_refs": [
+        14
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "轻量绗缝夹克": {
+      "category": "上装及外套",
+      "style_refs": [
+        14
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "短款立领羽绒服": {
+      "category": "上装及外套",
+      "style_refs": [
+        14
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "无领轻薄羽绒服": {
+      "category": "上装及外套",
+      "style_refs": [
+        14
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "半拉链针织衫": {
+      "category": "上装及外套",
+      "style_refs": [
+        14,
+        11
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "重磅T恤": {
+      "category": "上装及外套",
+      "style_refs": [
+        14
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "肌理感T恤": {
+      "category": "上装及外套",
+      "style_refs": [
+        14
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "莱赛尔衬衫": {
+      "category": "上装及外套",
+      "style_refs": [
+        14
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "落肩针织衫": {
+      "category": "上装及外套",
+      "style_refs": [
+        14
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "直筒牛仔裤": {
+      "category": "裤装",
+      "style_refs": [
+        14
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "微喇牛仔裤": {
+      "category": "裤装",
+      "style_refs": [
+        14
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "灯芯绒裤": {
+      "category": "裤装",
+      "style_refs": [
+        14,
+        11
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "垂感西裤": {
+      "category": "裤装",
+      "style_refs": [
+        14
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "弯刀裤": {
+      "category": "裤装",
+      "style_refs": [
+        14
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "直筒休闲裤": {
+      "category": "裤装",
+      "style_refs": [
+        14
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "直筒软壳裤": {
+      "category": "裤装",
+      "style_refs": [
+        14
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "轻量工装裤": {
+      "category": "裤装",
+      "style_refs": [
+        14
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "亚麻混纺裤": {
+      "category": "裤装",
+      "style_refs": [
+        14
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "单褶西裤": {
+      "category": "裤装",
+      "style_refs": [
+        14
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "德训鞋": {
+      "category": "鞋履",
+      "style_refs": [
+        14
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "复古跑鞋": {
+      "category": "鞋履",
+      "style_refs": [
+        14
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "极简板鞋": {
+      "category": "鞋履",
+      "style_refs": [
+        14
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "简约短靴": {
+      "category": "鞋履",
+      "style_refs": [
+        14
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "赛车鞋": {
+      "category": "鞋履",
+      "style_refs": [
+        14
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "低帮皮鞋": {
+      "category": "鞋履",
+      "style_refs": [
+        14
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "轻户外鞋": {
+      "category": "鞋履",
+      "style_refs": [
+        14
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "薄底运动鞋": {
+      "category": "鞋履",
+      "style_refs": [
+        14
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "厨师鞋": {
+      "category": "鞋履",
+      "style_refs": [
+        14
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "简洁乐福鞋": {
+      "category": "鞋履",
+      "style_refs": [
+        14
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "麂皮哈灵顿夹克": {
+      "category": "上装及外套",
+      "style_refs": [
+        11
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "羊绒针织衫": {
+      "category": "上装及外套",
+      "style_refs": [
+        11
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "羊毛双面呢大衣": {
+      "category": "上装及外套",
+      "style_refs": [
+        11
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "麻花针织开衫": {
+      "category": "上装及外套",
+      "style_refs": [
+        11
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "绗缝马甲": {
+      "category": "上装及外套",
+      "style_refs": [
+        11
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "针织Polo": {
+      "category": "上装及外套",
+      "style_refs": [
+        11
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "无结构西装": {
+      "category": "上装及外套",
+      "style_refs": [
+        11
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "亚麻衬衫": {
+      "category": "上装及外套",
+      "style_refs": [
+        11
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "羊绒混纺开衫": {
+      "category": "上装及外套",
+      "style_refs": [
+        11
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "高腰单褶西裤": {
+      "category": "裤装",
+      "style_refs": [
+        11
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "高腰双褶西裤": {
+      "category": "裤装",
+      "style_refs": [
+        11
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "羊毛混纺西裤": {
+      "category": "裤装",
+      "style_refs": [
+        11
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "垂感休闲西裤": {
+      "category": "裤装",
+      "style_refs": [
+        11
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "米白直筒裤": {
+      "category": "裤装",
+      "style_refs": [
+        11
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "亚麻混纺西裤": {
+      "category": "裤装",
+      "style_refs": [
+        11
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "高腰休闲裤": {
+      "category": "裤装",
+      "style_refs": [
+        11
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "轻量西裤": {
+      "category": "裤装",
+      "style_refs": [
+        11
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "法兰绒西裤": {
+      "category": "裤装",
+      "style_refs": [
+        11
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "麂皮乐福鞋": {
+      "category": "鞋履",
+      "style_refs": [
+        11
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "便士乐福鞋": {
+      "category": "鞋履",
+      "style_refs": [
+        11
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "麂皮德比鞋": {
+      "category": "鞋履",
+      "style_refs": [
+        11
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "切尔西短靴": {
+      "category": "鞋履",
+      "style_refs": [
+        11
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "系带皮靴": {
+      "category": "鞋履",
+      "style_refs": [
+        11
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "经典皮质运动鞋": {
+      "category": "鞋履",
+      "style_refs": [
+        11
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "驾车鞋": {
+      "category": "鞋履",
+      "style_refs": [
+        11
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "帆船鞋": {
+      "category": "鞋履",
+      "style_refs": [
+        11
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "简洁皮鞋": {
+      "category": "鞋履",
+      "style_refs": [
+        11
+      ],
+      "level": "L0",
+      "sku": null
+    },
+    "圆头皮鞋": {
+      "category": "鞋履",
+      "style_refs": [
+        11
+      ],
+      "level": "L0",
+      "sku": null
+    }
+  },
+  "products": [],
+  "legacy_refs": [
+    "../product_pool_snapshot.json",
+    "../in_stock_sku_catalog.json"
+  ]
+}

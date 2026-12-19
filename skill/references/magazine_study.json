@@ -1,0 +1,801 @@
+{
+  "meta": {
+    "name": "全球时尚杂志与发型造型刊学习库",
+    "version": "v1.0",
+    "updated": "2026-12-10",
+    "owner": "cn-outfit-stylist",
+    "purpose": "搭配师学习全球时尚刊物的风格/廓形/配色/品牌趋势；发型师学习专业美发与美容刊的剪烫染/造型/脸型适配结论；可复用结论按 12.3 沉淀进知识库后再用于选款与终审。",
+    "scope": "覆盖国际一线女刊、男装男刊、先锋创意艺术刊、街头潮流运动刊、亚洲生活方式刊、专业美发行业刊、美容时尚刊发型专题；未核验刊名列 pending，不编造。",
+    "verify_rule": "每条标注来源与核验日期；403/000 或打不开的站点不判可达；发型/穿搭结论须结合本人档案（160/48、腰细小腹平坦、暖白皮）调整，不照搬超模/明星剪裁。",
+    "rotation": {
+      "stylist": "每日 1 小时内：一线女刊/男刊 20 分钟 + 先锋/潮流/亚洲刊 20 分钟 + 品牌新品与版型适配 20 分钟；按刊轮值，时装周与颁奖季加跟秀场红毯。",
+      "hair": "每日 1 小时内：专业美发刊 30 分钟（剪烫染/脸型适配/造型集）+ 美容时尚刊发型专题 20 分钟 + 发型×领口/脸型/发色结论回写 O 章 10 分钟。"
+    }
+  },
+  "style_groups": [
+    "一、经典通勤类",
+    "二、休闲日常类",
+    "三、街头潮流类",
+    "四、复古怀旧类",
+    "五、女性气质类",
+    "六、个性前卫类",
+    "七、文化民族类",
+    "八、场合功能类"
+  ],
+  "entries": [
+    {
+      "id": "M001",
+      "role": "stylist",
+      "category": "国际一线女刊",
+      "title": "Vogue",
+      "origin": "美国/全球（28 版：US/UK/IT/FR/JP/CN/KR 等）",
+      "language": "多语言",
+      "positioning": "世界 Fashion Bible，一线顶刊；秀场趋势、高级成衣、红毯大片与设计师专题",
+      "style_groups": [
+        "一、经典通勤类",
+        "五、女性气质类",
+        "八、场合功能类"
+      ],
+      "value_stylist": "当季廓形/配色/面料趋势、红毯与高级成衣造型公式、TOP 品牌新品方向；造型板阶段调用其廓形与配色取向",
+      "value_hair": "参考封面与大片的发型轮廓、发量与妆容搭配，识别当季头部造型趋势",
+      "cadence": "每日轮值 1 版，时装周/颁奖季重点跟秀场与红毯",
+      "source": "vogue.com.cn 关于我们；Wikipedia Vogue magazine",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "M002",
+      "role": "stylist",
+      "category": "国际一线女刊",
+      "title": "Harper's Bazaar",
+      "origin": "美国/全球（含中文版《时尚芭莎》）",
+      "language": "多语言",
+      "positioning": "150+ 年全球第一本女性时尚杂志，成熟高级女装、美学与女性话题",
+      "style_groups": [
+        "一、经典通勤类",
+        "五、女性气质类",
+        "八、场合功能类"
+      ],
+      "value_stylist": "成熟女性高级通勤与晚宴造型、材质对比、配饰搭配规律；职业女性版型参考",
+      "value_hair": "成熟优雅盘发/低马尾/波浪与发型×领口协调参考",
+      "cadence": "每周 1 次跟专题与大片",
+      "source": "bazaar.com.cn 关于我们",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "M003",
+      "role": "stylist",
+      "category": "国际一线女刊",
+      "title": "Elle",
+      "origin": "法国/全球（含中文版《世界时装之苑》）",
+      "language": "多语言",
+      "positioning": "大众高端实用穿搭，单品组合、街头到职场过渡造型",
+      "style_groups": [
+        "一、经典通勤类",
+        "二、休闲日常类",
+        "五、女性气质类"
+      ],
+      "value_stylist": "日常可复制的单品叠穿、平价到高端混搭、当季热门配色；通勤休闲过渡公式",
+      "value_hair": "日常易打理发型、半扎发/锁骨发等生活化造型参考",
+      "cadence": "每周 1–2 次",
+      "source": "新浪时尚女刊五大二小；Elle 定位",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "M004",
+      "role": "stylist",
+      "category": "国际一线女刊",
+      "title": "Marie Claire 嘉人",
+      "origin": "法国/全球（含中文版《嘉人》）",
+      "language": "多语言",
+      "positioning": "职场女性时尚与美容，实用穿搭 + 职场气质",
+      "style_groups": [
+        "一、经典通勤类",
+        "二、休闲日常类",
+        "五、女性气质类"
+      ],
+      "value_stylist": "职场通勤剪裁、裤装与套装、鞋包比例；女性职业造型公式",
+      "value_hair": "干练职场发型与妆容协调参考",
+      "cadence": "每周 1 次",
+      "source": "新浪时尚女刊五大二小",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "M005",
+      "role": "stylist",
+      "category": "国际一线女刊",
+      "title": "Cosmopolitan 时尚COSMO",
+      "origin": "美国/全球（含中文版）",
+      "language": "多语言",
+      "positioning": "年轻都市女性潮流穿搭、派对与约会造型",
+      "style_groups": [
+        "二、休闲日常类",
+        "五、女性气质类",
+        "八、场合功能类"
+      ],
+      "value_stylist": "年轻向廓形、甜酷配色、场合造型；派对/约会单品组合",
+      "value_hair": "年轻感发色、卷度与造型趋势参考",
+      "cadence": "每周 1 次",
+      "source": "新浪时尚女刊五大二小",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "M006",
+      "role": "stylist",
+      "category": "国际一线女刊",
+      "title": "L'Officiel 时装",
+      "origin": "法国/全球（含中文版《时装 L'Officiel》）",
+      "language": "多语言",
+      "positioning": "高级成衣与设计师专题，二线女刊头部",
+      "style_groups": [
+        "一、经典通勤类",
+        "五、女性气质类",
+        "八、场合功能类"
+      ],
+      "value_stylist": "设计师品牌与小众剪裁识别、高级成衣廓形与面料",
+      "value_hair": "大片发型造型参考",
+      "cadence": "每两周 1 次",
+      "source": "新浪时尚女刊五大二小",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "M007",
+      "role": "stylist",
+      "category": "国际一线女刊",
+      "title": "Madame Figaro 世界",
+      "origin": "法国/全球（含中文版）",
+      "language": "多语言",
+      "positioning": "女性生活方式与时尚，知性优雅路线",
+      "style_groups": [
+        "一、经典通勤类",
+        "五、女性气质类"
+      ],
+      "value_stylist": "知性通勤、中性色与针织/风衣类经典单品组合",
+      "value_hair": "低盘发、知性卷发参考",
+      "cadence": "每两周 1 次",
+      "source": "新浪时尚女刊五大二小",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "M008",
+      "role": "stylist",
+      "category": "男装/中性男刊",
+      "title": "GQ",
+      "origin": "美国/全球（含中文版《GQ 男士》）",
+      "language": "多语言",
+      "positioning": "男装、理容、腕表、生活方式与男性时事",
+      "style_groups": [
+        "一、经典通勤类",
+        "二、休闲日常类",
+        "三、街头潮流类"
+      ],
+      "value_stylist": "男士通勤/休闲/理容造型、腕表鞋包配饰、成熟男性版型；中性风选款参考",
+      "value_hair": "男士短发/胡型/理容趋势，如 Caesar Cut 等复古回潮",
+      "cadence": "每周 1 次",
+      "source": "gq.com；gq.com.cn 关于我们",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "M009",
+      "role": "stylist",
+      "category": "男装/中性男刊",
+      "title": "Esquire 时尚先生",
+      "origin": "美国/全球（含中文版）",
+      "language": "多语言",
+      "positioning": "1933 年创刊世界早期男性杂志，成熟男性时尚 + 文学专题",
+      "style_groups": [
+        "一、经典通勤类",
+        "四、复古怀旧类"
+      ],
+      "value_stylist": "成熟绅士剪裁、正装与休闲切换、经典面料与配饰",
+      "value_hair": "成熟男性发型与胡须配合参考",
+      "cadence": "每周 1 次",
+      "source": "Esquire Wikipedia；时尚先生 mediakit",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "M010",
+      "role": "stylist",
+      "category": "男装/中性男刊",
+      "title": "Men's Health",
+      "origin": "美国/全球",
+      "language": "英语",
+      "positioning": "运动健康与机能生活方式穿搭",
+      "style_groups": [
+        "二、休闲日常类",
+        "三、街头潮流类"
+      ],
+      "value_stylist": "运动休闲、机能单品、体型训练友好版型；athleisure 公式",
+      "value_hair": "短发、利落运动发型参考",
+      "cadence": "每两周 1 次",
+      "source": "FeedSpot 美容/生活刊目录",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "M011",
+      "role": "stylist",
+      "category": "男装/中性男刊",
+      "title": "10 Magazine / 10 Men",
+      "origin": "英国/俄罗斯",
+      "language": "英语",
+      "positioning": "奢华时尚、艺术与美容，男装兄弟刊 10 Men",
+      "style_groups": [
+        "一、经典通勤类",
+        "六、个性前卫类",
+        "八、场合功能类"
+      ],
+      "value_stylist": "奢华材质与先锋剪裁、艺术感大片造型；高端选款方向",
+      "value_hair": "秀场发型与造型趋势参考",
+      "cadence": "每两周 1 次",
+      "source": "FeedSpot Beauty Magazines；10 Magazine 目录",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "M012",
+      "role": "stylist",
+      "category": "先锋创意艺术刊",
+      "title": "W Magazine",
+      "origin": "美国",
+      "language": "英语",
+      "positioning": "好莱坞红毯 + 先锋艺术大片，明星造型权重高",
+      "style_groups": [
+        "五、女性气质类",
+        "六、个性前卫类",
+        "八、场合功能类"
+      ],
+      "value_stylist": "红毯雕塑感礼服、前卫配色与造型张力；个性场合造型公式",
+      "value_hair": "红毯夸张造型、编发/盘发参考",
+      "cadence": "颁奖季重点跟",
+      "source": "W Magazine 公开目录",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "M013",
+      "role": "stylist",
+      "category": "先锋创意艺术刊",
+      "title": "Numéro",
+      "origin": "法国/全球",
+      "language": "法语/英语",
+      "positioning": "现代艺术感先锋时尚，编辑风格强烈",
+      "style_groups": [
+        "六、个性前卫类",
+        "四、复古怀旧类"
+      ],
+      "value_stylist": "先锋廓形、材质实验、复古与未来混合造型",
+      "value_hair": "艺术感发型与发色实验参考",
+      "cadence": "每两周 1 次",
+      "source": "新浪先锋时尚刊目录",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "M014",
+      "role": "stylist",
+      "category": "先锋创意艺术刊",
+      "title": "i-D",
+      "origin": "英国",
+      "language": "英语",
+      "positioning": "街头青年文化与街头时尚，封面眨眼标识",
+      "style_groups": [
+        "三、街头潮流类",
+        "六、个性前卫类"
+      ],
+      "value_stylist": "青年街头造型、层叠搭配、球鞋与丹宁组合",
+      "value_hair": "青年潮色发型、碎发纹理参考",
+      "cadence": "每周 1 次",
+      "source": "i-D 公开目录",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "M015",
+      "role": "stylist",
+      "category": "先锋创意艺术刊",
+      "title": "Dazed",
+      "origin": "英国",
+      "language": "英语",
+      "positioning": "先锋亚文化、潮流与艺术影像",
+      "style_groups": [
+        "三、街头潮流类",
+        "六、个性前卫类",
+        "七、文化民族类"
+      ],
+      "value_stylist": "亚文化造型、民族/复古元素混搭；个性前卫选款",
+      "value_hair": "前卫发型与造型参考",
+      "cadence": "每两周 1 次",
+      "source": "Dazed 公开目录",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "M016",
+      "role": "stylist",
+      "category": "先锋创意艺术刊",
+      "title": "AnOther Magazine",
+      "origin": "英国",
+      "language": "英语",
+      "positioning": "时尚与艺术深度专题，长周期编辑型刊",
+      "style_groups": [
+        "一、经典通勤类",
+        "六、个性前卫类"
+      ],
+      "value_stylist": "经典与先锋并置的剪裁思路、面料工艺深度",
+      "value_hair": "极简造型与发型轮廓参考",
+      "cadence": "每月 1 次",
+      "source": "AnOther 公开目录",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "M017",
+      "role": "stylist",
+      "category": "先锋创意艺术刊",
+      "title": "The Gentlewoman",
+      "origin": "英国",
+      "language": "英语",
+      "positioning": "女性深度生活方式刊，克制优雅路线",
+      "style_groups": [
+        "一、经典通勤类",
+        "五、女性气质类"
+      ],
+      "value_stylist": "克制中性色、利落套装、知性女性廓形",
+      "value_hair": "利落短发/低马尾参考",
+      "cadence": "每月 1 次",
+      "source": "The Gentlewoman 公开目录",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "M018",
+      "role": "stylist",
+      "category": "先锋创意艺术刊",
+      "title": "Wonderland",
+      "origin": "英国",
+      "language": "英语",
+      "positioning": "新锐潮流时尚，年轻艺人与先锋设计师",
+      "style_groups": [
+        "三、街头潮流类",
+        "六、个性前卫类"
+      ],
+      "value_stylist": "新锐品牌与年轻潮流廓形、街头混搭",
+      "value_hair": "新锐发型趋势参考",
+      "cadence": "每两周 1 次",
+      "source": "Wonderland 公开目录",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "M019",
+      "role": "stylist",
+      "category": "先锋创意艺术刊",
+      "title": "Re-Edition",
+      "origin": "法国",
+      "language": "法语/英语",
+      "positioning": "复古再版刊，vintage 造型与古着溯源",
+      "style_groups": [
+        "四、复古怀旧类"
+      ],
+      "value_stylist": "年代造型复原、古着单品搭配、复古配色与廓形",
+      "value_hair": "复古发型（波浪/盘发/短刘海）参考",
+      "cadence": "每月 1 次",
+      "source": "Re-Edition 公开目录",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "M020",
+      "role": "stylist",
+      "category": "先锋创意艺术刊",
+      "title": "A Magazine Curated By",
+      "origin": "比利时",
+      "language": "英语",
+      "positioning": "客座设计师/品牌策展主题刊，单期单一主题深挖",
+      "style_groups": [
+        "六、个性前卫类",
+        "四、复古怀旧类"
+      ],
+      "value_stylist": "策展视角下的单品体系与风格脉络；小众品牌识别",
+      "value_hair": "主题造型发型参考",
+      "cadence": "每季 1 次",
+      "source": "A Magazine Curated By 公开目录",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "M021",
+      "role": "stylist",
+      "category": "街头潮流运动刊",
+      "title": "Highsnobiety",
+      "origin": "德国/全球",
+      "language": "英语",
+      "positioning": "街头潮流、球鞋与轻奢混搭",
+      "style_groups": [
+        "三、街头潮流类"
+      ],
+      "value_stylist": "街头品牌梯队、球鞋搭配、oversize 与工装组合；潮牌优先级参考",
+      "value_hair": "潮流发型与发色趋势参考",
+      "cadence": "每周 1 次",
+      "source": "Highsnobiety 公开目录",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "M022",
+      "role": "stylist",
+      "category": "街头潮流运动刊",
+      "title": "Hypebeast",
+      "origin": "中国香港/全球",
+      "language": "英语",
+      "positioning": "街头球鞋潮品与潮流生活方式",
+      "style_groups": [
+        "三、街头潮流类"
+      ],
+      "value_stylist": "联名款识别、球鞋配色、潮牌层次搭配",
+      "value_hair": "街头发型参考",
+      "cadence": "每周 1 次",
+      "source": "Hypebeast 公开目录",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "M023",
+      "role": "stylist",
+      "category": "街头潮流运动刊",
+      "title": "Complex",
+      "origin": "美国",
+      "language": "英语",
+      "positioning": "嘻哈街头文化与球鞋娱乐",
+      "style_groups": [
+        "三、街头潮流类",
+        "六、个性前卫类"
+      ],
+      "value_stylist": "嘻哈廓形、宽松裤型、球鞋与配饰叠搭",
+      "value_hair": "嘻哈发型（辫发/卷发/寸头）参考",
+      "cadence": "每两周 1 次",
+      "source": "Complex 公开目录",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "M024",
+      "role": "stylist",
+      "category": "街头潮流运动刊",
+      "title": "Wallpaper*",
+      "origin": "英国",
+      "language": "英语",
+      "positioning": "设计、时尚与生活方式综合刊",
+      "style_groups": [
+        "一、经典通勤类",
+        "二、休闲日常类",
+        "六、个性前卫类"
+      ],
+      "value_stylist": "极简现代设计感穿搭、材质与线条；家居旅行搭配联动",
+      "value_hair": "极简利落发型参考",
+      "cadence": "每月 1 次",
+      "source": "Wallpaper* 公开目录",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "M025",
+      "role": "stylist",
+      "category": "亚洲生活方式刊",
+      "title": "POPEYE",
+      "origin": "日本",
+      "language": "日语",
+      "positioning": "Cityboy 日系休闲，年轻男性生活情报",
+      "style_groups": [
+        "二、休闲日常类"
+      ],
+      "value_stylist": "日系松弛 Cityboy 廓形、宽松裤型与简约鞋包；通勤休闲公式",
+      "value_hair": "日系短发、自然纹理参考",
+      "cadence": "每周 1 次",
+      "source": "BRUTUS/POPEYE 同宗报道；日本生活刊目录",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "M026",
+      "role": "stylist",
+      "category": "亚洲生活方式刊",
+      "title": "BRUTUS",
+      "origin": "日本",
+      "language": "日语",
+      "positioning": "成熟男性生活质感指南，内敛沉稳",
+      "style_groups": [
+        "一、经典通勤类",
+        "二、休闲日常类",
+        "四、复古怀旧类"
+      ],
+      "value_stylist": "成熟日系质感、叠穿层次、复古与现代平衡；老钱/极简方向参考",
+      "value_hair": "成熟日系发型参考",
+      "cadence": "每两周 1 次",
+      "source": "BRUTUS 报道（日本生活刊）",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "M027",
+      "role": "stylist",
+      "category": "亚洲生活方式刊",
+      "title": "韩国时尚刊群（W/ Vogue/Elle Korea、1st Look 等）",
+      "origin": "韩国",
+      "language": "韩语/英语",
+      "positioning": "韩星私服与舞台造型、韩系穿搭风向标",
+      "style_groups": [
+        "二、休闲日常类",
+        "五、女性气质类",
+        "八、场合功能类"
+      ],
+      "value_stylist": "韩系配色、温柔廓形、明星同款造型公式；影视造型参考",
+      "value_hair": "韩系发型（韩式烫/半扎/锁骨发）参考",
+      "cadence": "每周 1 次",
+      "source": "韩国时尚刊目录（待逐刊补主页）",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "M028",
+      "role": "stylist",
+      "category": "亚洲生活方式刊",
+      "title": "中国质感生活刊（T Magazine 中文、ELLEMEN 睿士、Kinfolk、周末画报等）",
+      "origin": "中国",
+      "language": "中文",
+      "positioning": "本土时尚与生活方式，落地大陆穿着场景与品牌",
+      "style_groups": [
+        "一、经典通勤类",
+        "二、休闲日常类",
+        "六、个性前卫类"
+      ],
+      "value_stylist": "本土品牌与渠道识别、大陆季节气候适配穿搭；通勤休闲落地公式",
+      "value_hair": "本土发型沙龙趋势参考",
+      "cadence": "每周 1 次",
+      "source": "中文时尚刊目录（待逐刊补主页）",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "M029",
+      "role": "hair",
+      "category": "专业美发行业刊",
+      "title": "American Salon",
+      "origin": "美国（1877 创刊，150 年历史）",
+      "language": "英语",
+      "positioning": "专业美容与美发权威资源，技术/趋势/明星发型/商业并重",
+      "style_groups": [
+        "二、休闲日常类",
+        "五、女性气质类",
+        "六、个性前卫类"
+      ],
+      "value_stylist": "明星发型反推服装风格与场合，辅助造型板头部方案",
+      "value_hair": "当季发型趋势、剪烫染技术、明星同款发型拆解、lookbook 造型集",
+      "cadence": "每周 1 次",
+      "source": "americansalon.com 2026 Lookbook；Zenoti 行业目录",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "M030",
+      "role": "hair",
+      "category": "专业美发行业刊",
+      "title": "Modern Salon",
+      "origin": "美国",
+      "language": "英语",
+      "positioning": "专业发型师教育与趋势，产品技法 step-by-step",
+      "style_groups": [
+        "二、休闲日常类",
+        "五、女性气质类"
+      ],
+      "value_stylist": "发型与领口/脸型协调参考",
+      "value_hair": "染发配方、剪裁技法、产品选品、明星发型拆解",
+      "cadence": "每周 1 次",
+      "source": "modernsalon.com；Zenoti 行业目录",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "M031",
+      "role": "hair",
+      "category": "专业美发行业刊",
+      "title": "Hairdressers Journal International (HJ)",
+      "origin": "英国（135+ 年）",
+      "language": "英语",
+      "positioning": "英国行业标杆，色彩创新、造型集、British Hairdressing Awards 获奖作品",
+      "style_groups": [
+        "五、女性气质类",
+        "六、个性前卫类"
+      ],
+      "value_stylist": "获奖造型风格反推场合与服装",
+      "value_hair": "当季金发/色彩趋势、沙龙造型集、大赛作品轮廓与纹理",
+      "cadence": "每两周 1 次",
+      "source": "mag.hji.co.uk；Zenoti 行业目录",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "M032",
+      "role": "hair",
+      "category": "专业美发行业刊",
+      "title": "Beauty Launchpad",
+      "origin": "美国（2002 创刊）",
+      "language": "英语",
+      "positioning": "沙龙专业人士教育，cut/color/style 趋势与沙龙经营",
+      "style_groups": [
+        "二、休闲日常类",
+        "五、女性气质类",
+        "六、个性前卫类"
+      ],
+      "value_stylist": "发型风格与造型板配套",
+      "value_hair": "年度 cut/color/style 主题、新品发布、专业技法",
+      "cadence": "每两周 1 次",
+      "source": "beautylaunchpad.com；Allured 2024 BLP Media Kit",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "M033",
+      "role": "hair",
+      "category": "专业美发行业刊",
+      "title": "Salon Today",
+      "origin": "美国",
+      "language": "英语",
+      "positioning": "沙龙经营为主，发型趋势为辅（营销/管理/技术/设计）",
+      "style_groups": [
+        "二、休闲日常类"
+      ],
+      "value_stylist": "—",
+      "value_hair": "沙龙经营视角下的高频需求发型、客户常见发型趋势",
+      "cadence": "每月 1 次",
+      "source": "Zenoti 行业目录；DaySmart Salon Magazines",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "M034",
+      "role": "hair",
+      "category": "专业美发行业刊",
+      "title": "Creative HEAD",
+      "origin": "英国/爱尔兰",
+      "language": "英语",
+      "positioning": "创意教育导向，视频访谈、灵感影像与行业新闻",
+      "style_groups": [
+        "六、个性前卫类"
+      ],
+      "value_stylist": "前卫发型反推个性造型",
+      "value_hair": "创意剪发、纹理造型、新锐发型师作品",
+      "cadence": "每月 1 次",
+      "source": "Zenoti 行业目录；DaySmart Salon Magazines",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "M035",
+      "role": "hair",
+      "category": "专业美发行业刊",
+      "title": "Hype Hair",
+      "origin": "美国（1992 创刊）",
+      "language": "英语",
+      "positioning": "黑人女性发型与美妆，明星发型专题",
+      "style_groups": [
+        "三、街头潮流类",
+        "五、女性气质类",
+        "七、文化民族类"
+      ],
+      "value_stylist": "民族/文化发型与服装搭配参考",
+      "value_hair": "编发、辫子、卷发造型与明星发型拆解",
+      "cadence": "每两周 1 次",
+      "source": "Hype Hair Wikipedia；Zenoti 行业目录",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "M036",
+      "role": "hair",
+      "category": "专业美发行业刊",
+      "title": "Professional Beauty",
+      "origin": "澳大利亚",
+      "language": "英语",
+      "positioning": "美容行业 B2B 双月刊，产品/活动/沙龙档案",
+      "style_groups": [
+        "二、休闲日常类"
+      ],
+      "value_stylist": "—",
+      "value_hair": "澳洲本地美容美发趋势、新品与护理方向",
+      "cadence": "每月 1 次",
+      "source": "Zenoti 行业目录",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "M037",
+      "role": "hair",
+      "category": "专业美发行业刊",
+      "title": "The Salon Magazine",
+      "origin": "英国",
+      "language": "英语",
+      "positioning": "发型趋势、护理产品与专家建议，面向发型师与顾客",
+      "style_groups": [
+        "二、休闲日常类",
+        "五、女性气质类"
+      ],
+      "value_stylist": "—",
+      "value_hair": "日常可落地发型、流行发色与产品推荐",
+      "cadence": "每两周 1 次",
+      "source": "DaySmart Salon Magazines",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "M038",
+      "role": "hair",
+      "category": "专业美发行业刊",
+      "title": "Coiffure de Paris",
+      "origin": "法国",
+      "language": "法语",
+      "positioning": "巴黎美发造型与法式风格发型",
+      "style_groups": [
+        "四、复古怀旧类",
+        "五、女性气质类"
+      ],
+      "value_stylist": "法式松弛造型反推穿搭",
+      "value_hair": "法式凌乱卷、低盘发、刘海造型与发色",
+      "cadence": "每月 1 次",
+      "source": "法国美发刊目录（待补官网核验）",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "M039",
+      "role": "hair",
+      "category": "美容时尚刊发型专题",
+      "title": "Byrdie",
+      "origin": "美国",
+      "language": "英语",
+      "positioning": "简化美容与风格指南，发型/护肤/美妆科普",
+      "style_groups": [
+        "二、休闲日常类",
+        "五、女性气质类"
+      ],
+      "value_stylist": "—",
+      "value_hair": "脸型×发型适配、发质护理、发色×肤色冷暖的科普型结论",
+      "cadence": "每周 1 次",
+      "source": "FeedSpot Beauty Magazines",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "M040",
+      "role": "hair",
+      "category": "美容时尚刊发型专题",
+      "title": "Essence（Beauty/Hair）",
+      "origin": "美国",
+      "language": "英语",
+      "positioning": "黑人女性美妆发专题，头发/护肤/身体护理",
+      "style_groups": [
+        "五、女性气质类",
+        "七、文化民族类"
+      ],
+      "value_stylist": "—",
+      "value_hair": "黑人女性发型与造型、明星美容发趋势",
+      "cadence": "每月 1 次",
+      "source": "FeedSpot Beauty Magazines",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "M041",
+      "role": "hair",
+      "category": "美容时尚刊发型专题",
+      "title": "时尚女刊美容版块（Vogue/Harper's Bazaar/Elle/Cosmopolitan Beauty）",
+      "origin": "全球",
+      "language": "多语言",
+      "positioning": "时尚大刊内嵌美容发专题，发型与妆容×大片造型联动",
+      "style_groups": [
+        "五、女性气质类",
+        "八、场合功能类"
+      ],
+      "value_stylist": "大片整体造型与服装呼应",
+      "value_hair": "当季发型妆容趋势、红毯造型解析；与服装造型板同步定稿",
+      "cadence": "随对应大刊轮值",
+      "source": "各刊官网 Beauty 版块",
+      "checked_at": "2026-12-10"
+    }
+  ],
+  "pending_titles": [
+    {
+      "title": "Popeye / Fudge / Spur / Ginza / Non-no / With（日本女性/中性生活刊）",
+      "reason": "待逐刊核验官网与定位后入库"
+    },
+    {
+      "title": "Vogue Korea / Elle Korea / W Korea / 1st Look / Dazed Korea 主页",
+      "reason": "待逐刊补主页与核验"
+    },
+    {
+      "title": "Robb Report / FT HTSI / Condé Nast Traveler（奢华生活方式刊）",
+      "reason": "待核验定位与风格归属"
+    },
+    {
+      "title": "SSENSE Magazine / Dover Street Market 刊物 / Poppy / A Magazine 续",
+      "reason": "买手店先锋刊，待核验"
+    },
+    {
+      "title": "Fantastic Man / Port Magazine（男装写真文化刊）",
+      "reason": "待核验"
+    },
+    {
+      "title": "NHF / The Salon Magazine（英）、Coiffure de Paris 官网",
+      "reason": "待补官网可达性核验"
+    }
+  ]
+}

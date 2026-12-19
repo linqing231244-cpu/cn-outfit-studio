@@ -1,0 +1,1243 @@
+{
+  "schema_version": "1.0",
+  "updated": "2026-12-10",
+  "daily_quota": 20,
+  "note": "名人/公众人物公开曝光造型原型库。style_tags 对齐 style_master_table.json 的 48 类风格名；source=检索 表示当轮经 GQ/VOGUE/Complex/Highsnobiety 等公开报道核验，source=公开原型 表示基于公认造型语言沉淀的通用公式，不含具体货号价格。锚定品牌为风格代表方向，购买前以官方信息为准。",
+  "outfits": [
+    {
+      "id": "C01",
+      "person": "David Beckham 贝克汉姆",
+      "identity": "英国足球名宿 / 时尚 icon",
+      "style_tags": [
+        "老钱风 Old Money",
+        "英伦风 British",
+        "通勤／商务休闲 Business Casual"
+      ],
+      "group": "一、经典通勤类",
+      "occasion": "街拍、休闲聚会、非正式活动",
+      "source": "检索（GQ Germany / IDN Times / VOGUE HK）",
+      "formula": {
+        "outer": "驼色双排扣羊毛大衣 / 藏青短款夹克 / 绞花针织开衫",
+        "mid": "薄款贴身高领毛衣或纯色圆领针织，避免粗厚大纹样",
+        "bottom": "同色系垂感西裤或水洗直筒丹宁",
+        "shoe": "黑色光皮德比 / 深棕布洛克 / 麂皮靴",
+        "accessory": "冷帽、皮质托特、腕表；条纹袜可做小面积亮色",
+        "hair": "短侧分或短寸，整洁低光泽"
+      },
+      "palette": "驼、藏青、炭灰、黑等中性色，中性色打底，小面积红色袜/围巾点睛",
+      "silhouette": "大衣合身不oversize，高领贴身收腰，裤线垂顺，整体沙漏式收腰轮廓",
+      "takeaway": "叠穿要薄贴内搭+厚外套；毛衣选黑灰驼中性色，花哨纹样交给外套；西裤不必成套，可与针织/夹克混搭",
+      "anchor_brands": [
+        "Ralph Lauren",
+        "RRL",
+        "John Lobb",
+        "Paul Smith",
+        "Saint Laurent"
+      ],
+      "fit_note": "宽厚上身避免粗绞花大图案毛衣；高领选贴身薄款，外层留肩线余量"
+    },
+    {
+      "id": "C02",
+      "person": "Ryan Gosling 瑞恩·高斯林",
+      "identity": "好莱坞演员",
+      "style_tags": [
+        "正装／礼服 Formal",
+        "静奢风 Quiet Luxury",
+        "通勤／商务休闲 Business Casual"
+      ],
+      "group": "一、经典通勤类",
+      "occasion": "红毯、颁奖、发布会、正式商务",
+      "source": "检索（British GQ / Hollywood Reporter / FashionBeans）",
+      "formula": {
+        "outer": "剪裁精准的定制西装/礼服，藏青、黑、炭灰为主，偶有米色/丝绒款",
+        "mid": "黑衬衫或白衬衫，领口解开 1~2 颗扣，No-tie 不打领带",
+        "bottom": "同套西裤，微褶修身直筒",
+        "shoe": "马衔扣牛津 / 切尔西靴 / 经典光皮正装鞋",
+        "accessory": "腕表、细项链；配饰克制",
+        "hair": "微乱短发，胡茬自然"
+      },
+      "palette": "黑、藏青、灰为主，纯色干净；重点靠剪裁面料而非印花",
+      "silhouette": "肩线精准、腰身略收，裤长及鞋面；正装放松领口后不显刻板",
+      "takeaway": "正装不必系领带，衬衫敞领+好剪裁即可得体；面料平整工整，套装纹理优先于图案",
+      "anchor_brands": [
+        "Gucci",
+        "Dolce&Gabbana",
+        "Tom Ford",
+        "TAG Heuer",
+        "Todd Snyder"
+      ],
+      "fit_note": "宽厚肩胸选垫肩适中的合身剪裁，避开过紧戗驳领；衬衫领口留白显脖颈修长"
+    },
+    {
+      "id": "C03",
+      "person": "Timothée Chalamet 提莫西·查拉梅",
+      "identity": "好莱坞演员",
+      "style_tags": [
+        "正装／礼服 Formal",
+        "解构主义／先锋风 Avant-garde",
+        "复古／古着风 Vintage"
+      ],
+      "group": "六、个性前卫类",
+      "occasion": "红毯、首映、颁奖实验造型",
+      "source": "检索（British GQ / VMAN / W Magazine / ABC News）",
+      "formula": {
+        "outer": "修身西装/丝绒礼服/皮革套装，肩线贴合，可加入金属胸甲等前卫结构",
+        "mid": "条纹衬衫、高领皮革内搭或单色紧身上衣",
+        "bottom": "修身直筒裤或皮裤，少量高腰喇叭尝试",
+        "shoe": "切尔西靴 / 尖头正装靴",
+        "accessory": "bolo 领带、领巾、亮色衬衫点缀",
+        "hair": "自然卷发，蓬松顶部"
+      },
+      "palette": "黑/摩卡棕打底，石灰绿、酒红等单点亮色；可大胆纹样但成套统一",
+      "silhouette": "偏 slim 修身、肩线利落，裤腿收窄；实验细节集中在单件",
+      "takeaway": "正装框架内做局部实验（一件先锋材质/配饰即可）；修身剪裁需要偏瘦体型支撑，宽厚体型不照搬窄裤",
+      "anchor_brands": [
+        "Givenchy",
+        "Celine",
+        "Tom Ford",
+        "Haider Ackermann",
+        "Hermès"
+      ],
+      "fit_note": "本档案宽厚上身不宜照搬超修身裤型；先锋感放在外套材质或一件配饰，中层保持素色收敛"
+    },
+    {
+      "id": "C04",
+      "person": "余文乐",
+      "identity": "香港演员 / 潮流 icon（志明风）",
+      "style_tags": [
+        "日系",
+        "工装风 Workwear",
+        "港风"
+      ],
+      "group": "二、休闲日常类",
+      "occasion": "日常街拍、周末出行、通勤休闲",
+      "source": "检索（今日头条 / 新浪时尚 / 别样 / 品玩）",
+      "formula": {
+        "outer": "短款工装夹克 / 水洗牛仔夹克 / M65 鱼尾风衣 / 工装马甲",
+        "mid": "纯色长袖 T 或衬衫叠穿（衬衫露领）",
+        "bottom": "宽松直筒工装裤或水洗丹宁，裤长自然落裤面",
+        "shoe": "Converse 1970s / New Balance 复古跑鞋 / Vans",
+        "accessory": "帆布托特、复古手表、钥匙串、冷帽",
+        "hair": "短寸或短碎发"
+      },
+      "palette": "黑、卡其、军绿、藏青等素色，不用大面积亮色与印花",
+      "silhouette": "短夹克提腰线显高，上松下直筒；内搭合身，外层宽松",
+      "takeaway": "日潮公式=短款外套+素内搭+直筒工装裤+复古跑鞋；基础款为主，靠细节配件加分；裤腿别选紧身",
+      "anchor_brands": [
+        "WTAPS",
+        "Visvim",
+        "NEIGHBORHOOD",
+        "MADNESS",
+        "New Balance"
+      ],
+      "fit_note": "宽厚上身选落肩≤2~3cm 的短夹克；工装裤中高腰直筒托腰腹，避免低裆垮裤"
+    },
+    {
+      "id": "C05",
+      "person": "王一博 / 王嘉尔",
+      "identity": "内地艺人 / 唱跳偶像",
+      "style_tags": [
+        "街头风 Streetwear",
+        "运动休闲 Athleisure",
+        "嘻哈风 Hip-hop"
+      ],
+      "group": "三、街头潮流类",
+      "occasion": "机场私服、舞台、休闲出行",
+      "source": "检索（新浪时尚 / 芒果TV / StockX / VOGUE）",
+      "formula": {
+        "outer": "教练夹克 / 机能外套 / 印花卫衣 / 联名 Track 套装",
+        "mid": "Logo 印花 T 或纯色卫衣",
+        "bottom": "工装裤、迷彩裤、束脚或阔腿运动裤",
+        "shoe": "联名球鞋 / Yeezy 型 / 滑板鞋",
+        "accessory": "渔夫帽/棒球帽、斜挎小包、项链、滑板",
+        "hair": "短碎或脏辫/舞台造型"
+      },
+      "palette": "黑白灰打底+军绿/迷彩/高饱和撞色；Logo 与联名标识是视觉重点",
+      "silhouette": "Oversize 卫衣+宽松裤，街头垮松廓形；舞台造型可更夸张",
+      "takeaway": "运动街头靠一套 Track 套装或一件联名外套成立；日常私服以素色+一件 Logo 单品平衡，避免全身堆砌",
+      "anchor_brands": [
+        "Palace",
+        "EVISU",
+        "Barbour",
+        "adidas",
+        "Nike",
+        "Fear of God"
+      ],
+      "fit_note": "宽厚体型穿 Oversize 需肩线仍可辨识；束脚裤别压小腿，运动裤选直筒微锥更利落"
+    },
+    {
+      "id": "C06",
+      "person": "靳东 / 胡歌",
+      "identity": "内地成熟男演员",
+      "style_tags": [
+        "通勤／商务休闲 Business Casual",
+        "老钱风 Old Money"
+      ],
+      "group": "一、经典通勤类",
+      "occasion": "职场、商务、机场、轻正式场合",
+      "source": "检索（新浪时尚 / 南方+ / 搜狐 / 腾讯 / 360娱乐）",
+      "formula": {
+        "outer": "藏青/炭灰西装、格纹大衣、丝绒夹克、短款休闲外套",
+        "mid": "高领毛衣、针织马甲叠穿衬衫、纯色 T 或白衬衫",
+        "bottom": "深色西裤，裤长与鞋面持平不堆褶",
+        "shoe": "棕色/黑色皮鞋、短靴",
+        "accessory": "眼镜、手表；叠穿按厚+中薄+薄梯度",
+        "hair": "背头或侧分，整洁利落"
+      },
+      "palette": "藏青、黑、灰为主，针织马甲用灰色做明度层次；一套不超三色",
+      "silhouette": "短款上衣提腰线，西装收腰；叠穿用马甲弱化臃肿感",
+      "takeaway": "西装可内搭高领去领带变休闲；多层叠穿注意面料薄厚梯度与同色系明度差；配饰眼镜+手表提升品位",
+      "anchor_brands": [
+        "Giorgio Armani",
+        "Ralph Lauren",
+        "Canali",
+        "Brioni",
+        "腕表/眼镜品牌"
+      ],
+      "fit_note": "宽厚上身西装选平肩适中款；格纹大衣膨胀感适度，小腹微凸避免紧身针织贴腹"
+    },
+    {
+      "id": "C07",
+      "person": "Harry Styles 哈里·斯泰尔斯",
+      "identity": "英国歌手",
+      "style_tags": [
+        "英伦风 British",
+        "摇滚风 Rock",
+        "中性风 Genderless",
+        "复古／古着风 Vintage"
+      ],
+      "group": "六、个性前卫类",
+      "occasion": "红毯、舞台、时尚活动",
+      "source": "检索（W Magazine / Marie Claire / Billboard / InStyle）",
+      "formula": {
+        "outer": "双排扣西装、丝绒礼服、廓形 blazer，可撞色/格纹",
+        "mid": "薄纱荷叶衬衫、彩色针织背心、紧身条纹针织",
+        "bottom": "高腰喇叭裤或 flare 西裤，裤长盖鞋面",
+        "shoe": "高跟靴/及踝靴/复古乐福",
+        "accessory": "粗项链、戒指、羽毛围巾、彩色美甲",
+        "hair": "蓬松卷发"
+      },
+      "palette": "柠檬黄、钴蓝、勃艮第、粉绿等高饱和配色，三色系或互补色搭配",
+      "silhouette": "高腰喇叭拉长比例，短上衣+高腰裤；雌雄同体剪裁",
+      "takeaway": "张扬时尚可从色彩与高腰喇叭入手；中性元素（荷叶衬衫/配饰）做局部，普通人照搬建议保留西装框架+一件亮色单品",
+      "anchor_brands": [
+        "Gucci",
+        "Harris Reed",
+        "S.S. Daley",
+        "Givenchy",
+        "Gucci"
+      ],
+      "fit_note": "喇叭裤/紧身针织对身材要求高；宽厚体型借鉴其配色与高腰思路，不照搬紧身剪裁与高跟靴"
+    },
+    {
+      "id": "C08",
+      "person": "David Gandy 大卫·甘迪",
+      "identity": "英国超模 / 绅装 icon",
+      "style_tags": [
+        "正装／礼服 Formal",
+        "英伦风 British",
+        "老钱风 Old Money"
+      ],
+      "group": "一、经典通勤类",
+      "occasion": "红毯、商务、绅士休闲",
+      "source": "检索（British GQ / The Lost Gentleman / 新浪时尚 / Lookastic）",
+      "formula": {
+        "outer": "双排扣三件套西装、羊毛/粗花呢大衣",
+        "mid": "马甲+白衬衫+领带；休闲时可换贴身圆领 T 塞裤腰",
+        "bottom": "同套西裤，挺括直筒",
+        "shoe": "深棕布洛克/德比，棕鞋配藏青灰西装皆宜",
+        "accessory": "口袋巾、领带、眼镜挂扣、腕表",
+        "hair": "短背头，干净硬朗"
+      },
+      "palette": "灰、藏青、驼、大地色；大胆配色配灰/米中性色压阵",
+      "silhouette": "三件套合身挺拔，马甲收腰；混搭保证三件中两件同材质同色",
+      "takeaway": "三件套是绅士精致感关键；混搭法则=同材质配对（粗花呢配粗花呢），配色不超过两个主色；棕德比是百搭绅士鞋",
+      "anchor_brands": [
+        "Suitsupply",
+        "Dunhill",
+        "John Lobb",
+        "Crockett & Jones",
+        "Tweed 品牌"
+      ],
+      "fit_note": "三件套马甲避免过紧勒腹；宽厚肩胸选双排扣时注意扣位，衬衫领围留余量"
+    },
+    {
+      "id": "C09",
+      "person": "Pharrell Williams / Kanye West / Drake",
+      "identity": "嘻哈音乐人 / 潮流主理人",
+      "style_tags": [
+        "嘻哈风 Hip-hop",
+        "街头风 Streetwear"
+      ],
+      "group": "三、街头潮流类",
+      "occasion": "舞台、颁奖、潮流活动、日常",
+      "source": "检索（Complex / Highsnobiety / GQ / Billboard / Esquire）",
+      "formula": {
+        "outer": "皮草/羽绒 bomber、廓形卫衣、Dickies 工装夹克、奢侈联名外套",
+        "mid": "Graphic T 或素色卫衣",
+        "bottom": "做旧/涂鸦丹宁、工装裤、宽松运动裤",
+        "shoe": "联名球鞋为主，Yeezy/NOCTA 等个人联名线",
+        "accessory": "粗金链、项链戒指、反戴帽、墨镜、腕表",
+        "hair": "脏辫/短发/包头造型"
+      },
+      "palette": "黑灰+大地色，皮草/亮面/金属做奢华感；可单色全身或高对比撞色",
+      "silhouette": "宽松廓形为主，上身垮松+宽松裤；配饰堆量是嘻哈身份符号",
+      "takeaway": "嘻哈奢华=基础街头单品+一件高价值材质/联名；金链与腕表是flex符号；普通人借鉴保留素色套装+一双好球鞋即可",
+      "anchor_brands": [
+        "BAPE",
+        "Billionaire Boys Club",
+        "Yeezy",
+        "NOCTA x Nike",
+        "Louis Vuitton"
+      ],
+      "fit_note": "宽厚体型避开全身垮松；oversize 外套内搭合身，裤装直筒不堆褶，金链选细款避免压颈"
+    },
+    {
+      "id": "C10",
+      "person": "George Clooney / Hugh Grant",
+      "identity": "好莱坞演员",
+      "style_tags": [
+        "老钱风 Old Money",
+        "极简风 Minimalist",
+        "通勤／商务休闲 Business Casual"
+      ],
+      "group": "一、经典通勤类",
+      "occasion": "约会、休闲出行、商务、红毯",
+      "source": "检索（British GQ / BAMF Style / InStyle / Esquire / GQ Notting Hill）",
+      "formula": {
+        "outer": "藏青 blazer、经典羊绒大衣、穿旧的软质 blazer",
+        "mid": "全黑/白 T、素色针织、微皱棉质衬衫",
+        "bottom": "剪裁利落西裤或直筒丹宁",
+        "shoe": "抛光牛津/德比、皮靴",
+        "accessory": "无 logo 背包、腕表；配饰极简",
+        "hair": "利落短发或自然花白"
+      },
+      "palette": "藏青、灰、黑、米等中性色，靠面料与剪裁显贵，不用图案",
+      "silhouette": "合身利落，裤长及鞋面；衬衫可随意半塞、袖口挽起，松弛不邋遢",
+      "takeaway": "老钱休闲=好面料基础款+合身剪裁；一件 blazer 配 T 可去商务；衬衫软质做旧感是加分项，不是皱乱",
+      "anchor_brands": [
+        "Giorgio Armani",
+        "Loro Piana",
+        "Brunello Cucinelli",
+        "The Row",
+        "Canali"
+      ],
+      "fit_note": "无 logo 高支面料对身材包容度好；小腹微凸选 T 恤微摆盖腹，不塞进紧身裤腰"
+    },
+    {
+      "id": "C11",
+      "person": "Tom Cruise 汤姆·克鲁斯",
+      "identity": "好莱坞演员",
+      "style_tags": [
+        "通勤／商务休闲 Business Casual",
+        "正装／礼服 Formal"
+      ],
+      "group": "一、经典通勤类",
+      "occasion": "红毯、宣传、日常出行",
+      "source": "公开原型（公认经典美式剪裁路线）",
+      "formula": {
+        "outer": "合身深色西装、短款皮夹克、飞行夹克",
+        "mid": "衬衫或纯色针织",
+        "bottom": "直筒西裤或丹宁",
+        "shoe": "光皮正装鞋或短靴",
+        "accessory": "腕表，简洁",
+        "hair": "利落短发"
+      },
+      "palette": "黑、藏青、棕、酒红；低饱和稳重",
+      "silhouette": "短款上衣+直筒裤，强调挺拔比例，腰线抬高",
+      "takeaway": "小个子男士经典思路：短外套+直筒裤+同色系顺色拉长身形；剪裁挺拔比宽松更显精神",
+      "anchor_brands": [
+        "Tom Ford",
+        "Brioni",
+        "Ralph Lauren",
+        "Belstaff"
+      ],
+      "fit_note": "本档案 167cm 可借鉴短上衣+直筒裤比例；外套肩线落肩不超 2cm，裤长及鞋面"
+    },
+    {
+      "id": "C12",
+      "person": "陈冠希 Edison Chen",
+      "identity": "香港艺人 / CLOT 主理人",
+      "style_tags": [
+        "复古／古着风 Vintage",
+        "街头风 Streetwear",
+        "日系"
+      ],
+      "group": "四、复古怀旧类",
+      "occasion": "街拍、潮流活动、日常",
+      "source": "公开原型（公认港潮+日古着混搭路线）",
+      "formula": {
+        "outer": "古着夹克、复古棒球/牛仔夹克、工装外套",
+        "mid": "复古印花 T、夏威夷/格纹衬衫",
+        "bottom": "直筒丹宁或工装裤",
+        "shoe": "复古板鞋/球鞋/帆布鞋",
+        "accessory": "反戴帽、项链、手表、包袋",
+        "hair": "短碎或短发造型"
+      },
+      "palette": "做旧红蓝、芥黄、牛仔蓝；复古印花与年代感图案",
+      "silhouette": "宽松直筒为主，短夹克+高腰裤；混搭不同年代单品",
+      "takeaway": "古着混搭=一件年代感外套+基础内搭；图案完整可辨即可，破损程度远低于废土风；港潮重细节配件",
+      "anchor_brands": [
+        "CLOT",
+        "BAPE",
+        "Visvim",
+        "Levi's Vintage",
+        "Stüssy"
+      ],
+      "fit_note": "复古印花放外层，中层素色；丹宁选中高腰直筒，避免大图案横向条纹压宽上身"
+    },
+    {
+      "id": "C13",
+      "person": "周润发",
+      "identity": "香港演员",
+      "style_tags": [
+        "港风",
+        "基础休闲／Normcore"
+      ],
+      "group": "二、休闲日常类",
+      "occasion": "日常出行、休闲生活",
+      "source": "公开原型（公认港风成熟休闲路线）",
+      "formula": {
+        "outer": "宽松夹克、衬衫外套、休闲外套",
+        "mid": "素色 T 或针织",
+        "bottom": "宽松直筒长裤/休闲裤",
+        "shoe": "休闲鞋/皮鞋",
+        "accessory": "简约，不堆砌",
+        "hair": "短寸"
+      },
+      "palette": "黑、灰、卡其、深蓝，素色低饱和",
+      "silhouette": "宽松舒适但不拖沓，裤长利落",
+      "takeaway": "港风成熟休闲=宽松外套+素内搭+直筒裤；舒适优先，面料自然垂顺，不刻意造型",
+      "anchor_brands": [
+        "国产基础款",
+        "Levi's",
+        "Carhartt"
+      ],
+      "fit_note": "宽松外套注意肩线框架；小腹微凸避免软塌面料贴腹，裤腰中高腰"
+    },
+    {
+      "id": "C14",
+      "person": "金城武",
+      "identity": "港台演员",
+      "style_tags": [
+        "日系",
+        "极简风 Minimalist"
+      ],
+      "group": "二、休闲日常类",
+      "occasion": "通勤、日常、低调出行",
+      "source": "公开原型（公认日系素色松弛路线）",
+      "formula": {
+        "outer": "素色夹克、风衣、薄外套",
+        "mid": "纯色针织或衬衫",
+        "bottom": "垂感直筒长裤",
+        "shoe": "德比/乐福/简约板鞋",
+        "accessory": "无明显 logo",
+        "hair": "自然短发"
+      },
+      "palette": "米、灰、藏青、黑，同色系顺色",
+      "silhouette": "合身微松，线条干净，整体垂顺",
+      "takeaway": "日系极简靠面料质感与配色；全身同色系深浅过渡，一件质感外套即可成立",
+      "anchor_brands": [
+        "Lemaire",
+        "A.P.C.",
+        "COS",
+        "Uniqlo U"
+      ],
+      "fit_note": "素色顺色有收敛效果；宽厚上身外层选挺括面料，避免软塌针织贴身"
+    },
+    {
+      "id": "C15",
+      "person": "Eddie Redmayne 埃迪·雷德梅恩",
+      "identity": "英国演员",
+      "style_tags": [
+        "学院风／预科生风 Preppy",
+        "暗黑学院风 Dark Academia",
+        "英伦风 British"
+      ],
+      "group": "一、经典通勤类",
+      "occasion": "红毯、文化活动、日常",
+      "source": "公开原型（公认英伦学院知识分子路线）",
+      "formula": {
+        "outer": "粗花呢/人字纹 blazer、复古西装",
+        "mid": "针织背心、衬衫、高领",
+        "bottom": "法兰绒/灯芯绒直筒裤",
+        "shoe": "布洛克德比/乐福",
+        "accessory": "领带/领结、围巾、眼镜",
+        "hair": "侧分短发"
+      },
+      "palette": "棕褐、墨绿、酒红、灰蓝；暖调复古",
+      "silhouette": "合身规整，叠穿层次：衬衫+背心+外套",
+      "takeaway": "学院知识分子=粗花呢西装+针织背心+灯芯绒裤；花纹集中在西装面料，中层素色；书卷气靠叠穿和配饰",
+      "anchor_brands": [
+        "Ralph Lauren",
+        "Thom Browne",
+        "Brooks Brothers",
+        "GANT",
+        "Church's"
+      ],
+      "fit_note": "粗花呢有膨胀感，外层合身不宽松；背心选薄款不勒腹，裤装直筒托腰"
+    },
+    {
+      "id": "C16",
+      "person": "Ryan Reynolds / Paul Rudd",
+      "identity": "好莱坞喜剧演员",
+      "style_tags": [
+        "通勤／商务休闲 Business Casual",
+        "美式复古 Americana"
+      ],
+      "group": "一、经典通勤类",
+      "occasion": "宣传、通勤、休闲活动",
+      "source": "公开原型（公认美式休闲西装路线）",
+      "formula": {
+        "outer": "休闲 blazer、牛仔夹克、皮衣",
+        "mid": "T 恤、衬衫或针织",
+        "bottom": "丹宁或卡其直筒裤",
+        "shoe": "板鞋/德比/休闲靴",
+        "accessory": "腕表、简洁",
+        "hair": "利落短发"
+      },
+      "palette": "蓝、棕、灰、白；美式清爽配色",
+      "silhouette": "西装+丹宁混搭，合身不正式；裤型直筒",
+      "takeaway": "商务休闲平衡点=一件 blazer 配 T 恤/丹宁；不必成套，鞋履休闲化即可降低正式度",
+      "anchor_brands": [
+        "Ralph Lauren",
+        "Levi's",
+        "Flannel",
+        "Clark's"
+      ],
+      "fit_note": "blazer 内搭 T 恤时领口留白；丹宁裤中高腰直筒，避免与上衣同时宽松"
+    },
+    {
+      "id": "C17",
+      "person": "日本男模 / Cityboy 代表",
+      "identity": "日本男装模特与编辑群体",
+      "style_tags": [
+        "日系",
+        "基础休闲／Normcore"
+      ],
+      "group": "二、休闲日常类",
+      "occasion": "城市日常、通勤休闲",
+      "source": "检索+公开原型（Japanese Workwear / Cityboy 指南）",
+      "formula": {
+        "outer": "chore 夹克、尼龙薄壳、中长款 mac 外套/工装夹克",
+        "mid": "牛津扣领衬衫、重磅 T、卫衣、素针织",
+        "bottom": "直筒丹宁、fatigue 工装裤、宽腿卡其",
+        "shoe": "简约板鞋、帆布鞋或低调德比/乐福",
+        "accessory": "托特包、帽子；支持步行城市的实用单品",
+        "hair": "自然短发"
+      },
+      "palette": "黑、藏青、卡其、橄榄、米白；低饱和中性色",
+      "silhouette": "合身内搭+宽松外层，裤装自然腰/略高腰，直线条从胯到鞋",
+      "takeaway": "Cityboy 裤型决定整体廓形：直筒/宽腿裤营造松弛直线；避开紧身裤；外套不过度技术化或正式",
+      "anchor_brands": [
+        "Beams",
+        "United Arrows",
+        "Nanamica",
+        "A.P.C.",
+        "Converse"
+      ],
+      "fit_note": "上身宽厚内搭合身，外层留松量；裤腰自然腰以上，裤长不堆脚面"
+    },
+    {
+      "id": "C18",
+      "person": "陈伟霆 / 郑恺",
+      "identity": "内地男演员",
+      "style_tags": [
+        "街头风 Streetwear",
+        "通勤／商务休闲 Business Casual"
+      ],
+      "group": "三、街头潮流类",
+      "occasion": "机场、活动、轻熟休闲",
+      "source": "公开原型（公认轻熟潮男路线）",
+      "formula": {
+        "outer": "夹克、短款风衣、休闲西装",
+        "mid": "针织或 T 恤",
+        "bottom": "直筒裤/修身丹宁",
+        "shoe": "潮流板鞋/皮鞋",
+        "accessory": "项链、腕表、包袋",
+        "hair": "短侧分"
+      },
+      "palette": "黑、灰、棕为主，单点亮色或金属点缀",
+      "silhouette": "短款提腰，裤型利落，成熟中带潮流感",
+      "takeaway": "轻熟潮男=基础商务单品+一件潮流元素；成熟度靠剪裁，潮流感靠鞋/配件，不堆砌街头大图案",
+      "anchor_brands": [
+        "Saint Laurent",
+        "Amiri",
+        "Givenchy",
+        "Nike"
+      ],
+      "fit_note": "轻熟路线外套选挺括版型；裤装别紧身，留出活动余量"
+    },
+    {
+      "id": "C19",
+      "person": "张国荣 Leslie Cheung",
+      "identity": "香港歌手 / 演员",
+      "style_tags": [
+        "港风",
+        "中性风 Genderless",
+        "复古／古着风 Vintage"
+      ],
+      "group": "四、复古怀旧类",
+      "occasion": "舞台、红毯、写真",
+      "source": "公开原型（公认港风复古中性路线）",
+      "formula": {
+        "outer": "剪裁西装、皮衣、复古外套",
+        "mid": "衬衫、针织、柔感内搭",
+        "bottom": "直筒西裤或丹宁",
+        "shoe": "皮鞋/靴子",
+        "accessory": "领巾、耳饰、丝巾",
+        "hair": "中分/蓬松短发"
+      },
+      "palette": "黑、白、酒红、灰；强烈个人风格配色",
+      "silhouette": "修长剪裁，线条柔美与硬朗并置",
+      "takeaway": "港风前卫=经典剪裁框架内加入中性柔感细节；配色与发型是个人风格关键，普通人借鉴一件柔感配饰即可",
+      "anchor_brands": "复古定制西装",
+      "fit_note": "中性柔感元素做局部；本档案宽厚体型保留西装利落肩线，不照搬柔窄剪裁"
+    },
+    {
+      "id": "C20",
+      "person": "黄轩",
+      "identity": "内地男演员",
+      "style_tags": [
+        "极简风 Minimalist",
+        "通勤／商务休闲 Business Casual"
+      ],
+      "group": "一、经典通勤类",
+      "occasion": "日常、文艺通勤、活动",
+      "source": "公开原型（公认简约文艺通勤路线）",
+      "formula": {
+        "outer": "素色大衣、夹克、休闲西装",
+        "mid": "针织、衬衫、素 T",
+        "bottom": "垂感直筒长裤",
+        "shoe": "简约皮鞋/板鞋",
+        "accessory": "极简，无明显标识",
+        "hair": "自然短发"
+      },
+      "palette": "米、灰、藏青、黑，低饱和同色系",
+      "silhouette": "干净垂顺，合身微松，线条简洁",
+      "takeaway": "文艺极简=少件数+好面料+同色系；层次靠面料厚薄而非图案，整体安静克制",
+      "anchor_brands": [
+        "Theory",
+        "COS",
+        "Lemaire",
+        "之禾 ICICLE"
+      ],
+      "fit_note": "极简顺色收敛上身宽度；外层选有骨架面料，避免软塌贴身"
+    },
+    {
+      "id": "C21",
+      "person": "Jane Birkin 简·柏金",
+      "identity": "英国演员 / 歌手，法式时尚鼻祖",
+      "style_tags": [
+        "法式优雅 French Chic",
+        "老钱风 Old Money"
+      ],
+      "group": "一、经典通勤类",
+      "occasion": "街拍、日常出行、戛纳与演出场合",
+      "source": "检索（VOGUE HK / 凤凰网 / 新浪时尚 / 中国服饰）",
+      "formula": {
+        "outer": "宽松垂坠白衬衫或硬挺风衣，袖子随意卷起；偶叠针织背心",
+        "mid": "基础白 T 或贴身上衣，不堆图案",
+        "bottom": "高腰直筒或微喇牛仔裤，裤长自然落裤面",
+        "shoe": "帆布鞋、乐福或绑带平底凉鞋",
+        "accessory": "柳条篮/藤编包、叠戴细项链、丝巾；配饰少而松弛",
+        "hair": "散落棕长发配凌乱刘海，自然不刻意"
+      },
+      "palette": "白、牛仔蓝、米、卡其等素色，靠面料松弛感而非配色出彩",
+      "silhouette": "合身内搭+宽松外层，高腰裤提腰线；整体随性不垮塌",
+      "takeaway": "法式松弛=基础素色单品+一件宽松外套+藤编包；卷袖、半塞衣角等随意细节是关键，不靠 Logo 与堆砌",
+      "anchor_brands": [
+        "Hermès",
+        "agnès b.",
+        "Jacquemus",
+        "Converse",
+        "Levi's"
+      ],
+      "fit_note": "宽厚上身外层选有垂感的衬衫/风衣留肩量，避免软塌针织贴腹；牛仔裤中高腰直筒托腰腹，不选低裆垮裤"
+    },
+    {
+      "id": "C22",
+      "person": "Jennie Kim 金珍妮",
+      "identity": "韩国 BLACKPINK 成员，Chanel 品牌大使",
+      "style_tags": [
+        "韩系",
+        "通勤／商务休闲 Business Casual"
+      ],
+      "group": "二、休闲日常类",
+      "occasion": "机场私服、品牌秀场与活动",
+      "source": "检索（Harper's BAZAAR Korea / 朝鲜日报 OSEN / bntnews / CelebMafia）",
+      "formula": {
+        "outer": "小香风粗花呢外套或长款大衣，短款夹克提腰线",
+        "mid": "半拉链针织套头、素色 T 或衬衫，下摆露白边做层次",
+        "bottom": "阔腿牛仔裤、条纹裤或同套宽松西装裤",
+        "shoe": "乐福、系带皮鞋或芭蕾平底鞋",
+        "accessory": "麂皮 flap 包、皮带收腰、报童帽/棒球帽、小巧耳饰",
+        "hair": "长波浪自然披肩，或半扎随性造型"
+      },
+      "palette": "米、燕麦、藏青、黑等低饱和中性色，牛仔蓝提亮；一套不超三色",
+      "silhouette": "短外套+高腰阔腿裤拉长比例；套装可用皮带收腰避免臃肿",
+      "takeaway": "韩系机场感=精致针织/粗花呢+阔腿牛仔+一只质感包；用皮带和露白内搭制造层次，避免全身松垮",
+      "anchor_brands": [
+        "Chanel",
+        "Standalone",
+        "adidas",
+        "Calvin Klein"
+      ],
+      "fit_note": "宽厚肩胸粗花呢选平肩适中款，避开夸张垫肩；收腰皮带避开勒腹位置，裤装中高腰直筒"
+    },
+    {
+      "id": "C23",
+      "person": "Audrey Hepburn 奥黛丽·赫本",
+      "identity": "好莱坞传奇演员，老好莱坞优雅icon",
+      "style_tags": [
+        "淑女风 Lady Style",
+        "极简风 Minimalist"
+      ],
+      "group": "五、女性气质类",
+      "occasion": "红毯、影视造型、日常通勤",
+      "source": "检索（InStyle / Byrdie / Who What Wear / 西班牙文化部服饰博物馆）",
+      "formula": {
+        "outer": "线条利落的短外套或大衣，船领/一字领上衣",
+        "mid": "纯色针织、白衬衫或高领，干净无图案",
+        "bottom": "黑色七分裤/capri 或及膝直筒半裙",
+        "shoe": "芭蕾平底鞋、乐福或低跟鞋",
+        "accessory": "珍珠项链、长手套、丝巾、墨镜；配饰克制经典",
+        "hair": "利落盘发或短碎发，露出肩颈线条"
+      },
+      "palette": "黑、白、米、藏青纯色为主，靠剪裁与仪态显贵，不用印花",
+      "silhouette": "合身挺拔，七分裤露踝显修长；上身短款提腰线",
+      "takeaway": "淑女优雅=简洁线条+经典单品+仪态；小黑裙/七分裤/芭蕾鞋是骨架，丝巾珍珠做点缀，全身元素做减法",
+      "anchor_brands": [
+        "Givenchy",
+        "Chloé",
+        "Joseph",
+        "Salvatore Ferragamo"
+      ],
+      "fit_note": "宽厚上身选船领/方领露颈拉长线条；外层合身不紧绷，七分裤中高腰直筒托住腰腹，避免软塌面料贴腹"
+    },
+    {
+      "id": "C24",
+      "person": "张曼玉 Maggie Cheung",
+      "identity": "香港演员，90 年代港风代表",
+      "style_tags": [
+        "港风",
+        "复古／古着风 Vintage"
+      ],
+      "group": "四、复古怀旧类",
+      "occasion": "街拍、影视剧造型、戛纳红毯",
+      "source": "检索（新浪时尚 / 时尚芭莎 / 凤凰网 / 腾讯娱乐）",
+      "formula": {
+        "outer": "Oversize 垫肩西装、皮衣外套或牛仔外套",
+        "mid": "条纹/纯色衬衫、背心吊带，领口敞开露锁骨",
+        "bottom": "高腰直筒牛仔、阔腿裤或收腰半裙",
+        "shoe": "皮鞋、短靴或玛丽珍",
+        "accessory": "丝巾、墨镜、银色粗链、叠戴项链、包袋",
+        "hair": "利落短发或蓬松中长发，港风造型感"
+      },
+      "palette": "黑、牛仔蓝、卡其、酒红；复古做旧感配色，印花集中在单件",
+      "silhouette": "宽肩+高腰直筒，上宽下直；短外套配高腰裤提比例",
+      "takeaway": "港风复古=垫肩西装/皮衣+素内搭+高腰直筒裤；丝巾墨镜是点睛，叠穿靠厚薄与明度层次，不堆砌图案",
+      "anchor_brands": [
+        "Loewe",
+        "Chanel",
+        "Cartier",
+        "Tiffany & Co.",
+        "Levi's"
+      ],
+      "fit_note": "垫肩西装选肩线可辨识的合身款，宽厚上身不照搬超宽箱型；高腰裤中腰直筒托腹，避免低腰露腹"
+    },
+    {
+      "id": "C25",
+      "person": "Rihanna 蕾哈娜",
+      "identity": "巴巴多斯歌手 / 潮流主理人",
+      "style_tags": [
+        "街头风 Streetwear",
+        "运动休闲 Athleisure"
+      ],
+      "group": "三、街头潮流类",
+      "occasion": "机场出行、舞台、日常街拍",
+      "source": "检索（PUMA 官网 / W Magazine / Billboard / CelebMafia）",
+      "formula": {
+        "outer": "oversize 运动外套、教练夹克或宽松皮衣",
+        "mid": "素色背心/紧身 T 或联名卫衣",
+        "bottom": "宽松运动裤、工装裤或束脚 jogger",
+        "shoe": "厚底联名球鞋/板鞋，常作为全身视觉重点",
+        "accessory": "棒球帽/渔夫帽、斜挎小包、粗项链、墨镜、腕表",
+        "hair": "脏辫/短卷/舞台造型，随风格切换"
+      },
+      "palette": "黑白灰打底，军绿/迷彩/亮色球鞋或配饰点睛；联名标识是视觉重点",
+      "silhouette": "宽松廓形为主，上身垮松+宽松裤；可用一件亮色鞋包收束全身",
+      "takeaway": "街头运动=一套 Track 套装或一件联名外套成立；日常以素色+一双好球鞋平衡，避免全身 Logo 堆砌；亮色集中在鞋履",
+      "anchor_brands": [
+        "FENTY x PUMA",
+        "adidas",
+        "Nike x Jacquemus",
+        "Miu Miu",
+        "Louis Vuitton"
+      ],
+      "fit_note": "宽厚体型穿 oversize 仍要保持肩线可辨；运动裤选直筒微锥不压小腿，腰头中高腰托腹，避开全身软塌垮装"
+    },
+    {
+      "id": "C26",
+      "person": "Charlotte Casiraghi 夏洛特·卡西拉吉",
+      "identity": "摩纳哥王室后裔，马术运动员 / Gucci、Chanel 合作面孔",
+      "style_tags": [
+        "老钱风 Old Money",
+        "法式优雅 French Chic"
+      ],
+      "group": "一、经典通勤类",
+      "occasion": "马术活动、品牌秀场、红毯与日常",
+      "source": "检索（W Magazine / HELLO! / Notorious Magazine / 新浪时尚）",
+      "formula": {
+        "outer": "经典 blazer、粗花呢套装或羊绒大衣，剪裁挺括",
+        "mid": "白衬衫、素色针织或 Polo 衫，领口整洁",
+        "bottom": "马术风马裤/烟管裤或垂感西裤，利落直筒",
+        "shoe": "马靴、乐福或抛光德比/牛津",
+        "accessory": "马术帽、墨镜、丝巾、质感皮包、腕表；配饰克制",
+        "hair": "低马尾或凌乱发髻，整洁低光泽"
+      },
+      "palette": "藏青、灰、驼、白、黑等中性色，靠面料与剪裁显贵，不用图案",
+      "silhouette": "合身挺拔，腰线清晰；套装同材质同色，混搭保证两件配对",
+      "takeaway": "老钱马术风=挺括 blazer/套装+素内搭+直筒裤+乐福/马靴；好面料基础款+得体剪裁，一件经典皮包即可，不追潮流标识",
+      "anchor_brands": [
+        "Chanel",
+        "Gucci",
+        "Saint Laurent",
+        "Loro Piana",
+        "Hermès"
+      ],
+      "fit_note": "宽厚肩胸选垫肩适中的合身西装，马甲不勒腹；裤装中高腰直筒托腰腹，外层留活动余量不贴身上"
+    },
+    {
+      "id": "C27",
+      "person": "新垣结衣 Aragaki Yui",
+      "identity": "日本女演员 / 模特",
+      "style_tags": [
+        "日系",
+        "通勤／商务休闲 Business Casual"
+      ],
+      "group": "二、休闲日常类",
+      "occasion": "影视剧造型、日常通勤与休闲",
+      "source": "检索（新浪时尚 / 凤凰网 / ELLE 中文网 / Woomy 私服整理）",
+      "formula": {
+        "outer": "浅色针织开衫、休闲风衣或牛仔外套，松弛柔和",
+        "mid": "纯色针织、衬衫或素 T，一件带设计细节即可",
+        "bottom": "A 字长裙、过膝半裙或垂感直筒长裤",
+        "shoe": "简约乐福、平底鞋或休闲板鞋",
+        "accessory": "小巧耳饰、薄项链、素色包袋；配饰简洁",
+        "hair": "自然短发或低马尾，清爽亲和"
+      },
+      "palette": "米、灰、燕麦、藏青、白低饱和同色系，柔和安静",
+      "silhouette": "合身微松，线条干净垂顺；A 字裙藏肉显温婉",
+      "takeaway": "日系松弛通勤=素色针织/衬衫+A 字长裙或垂感直筒裤；同色系深浅过渡，一件有设计感的单品即可，整体温柔不刻板",
+      "anchor_brands": [
+        "LE CIEL BLEU",
+        "KALANCHOE",
+        "COS",
+        "A.P.C.",
+        "Uniqlo U"
+      ],
+      "fit_note": "素色顺色收敛上身宽度；外层选有骨架面料避免软塌贴腹，裙裤中高腰直筒托住腰腹，内搭合身不臃肿"
+    },
+    {
+      "id": "C28",
+      "person": "Sienna Miller 西耶娜·米勒",
+      "identity": "英美演员，2000 年代 Boho-chic 代表 It-girl",
+      "style_tags": [
+        "波西米亚 Boho"
+      ],
+      "group": "四、复古怀旧类",
+      "occasion": "首映礼、街拍、音乐节与日常出行",
+      "source": "检索（Who What Wear / W Magazine / The Gloss / ELLE Norway / RF Awards）",
+      "formula": {
+        "outer": "oversize 皮夹克、麂皮外套或针织罩衫",
+        "mid": "蕾丝吊带裙/丝质 slip dress、背心或碎花上衣",
+        "bottom": "牛仔半裙、流苏长裙或直筒牛仔裤",
+        "shoe": "牛仔靴、及膝长靴或木楔凉鞋",
+        "accessory": "金 choker、叠戴长项链、手镯、宽檐帽、复古包袋",
+        "hair": "松散中长发/层次刘海，自然微卷"
+      },
+      "palette": "大地棕、米白、牛仔蓝、复古印花；自然材质与暖调为主",
+      "silhouette": "柔感裙装+一件硬朗皮夹克平衡；高腰裙裤拉长比例",
+      "takeaway": "波西米亚=蕾丝/丝质吊带裙+牛仔靴或皮夹克+复古金饰；碎花与流苏集中在下装或单件，上身用素色压阵，避免全身浪漫堆砌",
+      "anchor_brands": [
+        "Chloé",
+        "Balenciaga",
+        "Givenchy",
+        "Marks & Spencer",
+        "Levi's"
+      ],
+      "fit_note": "宽厚上身皮夹克选落肩≤2~3cm 的短款；柔感内搭不贴身勒腹，裙裤中高腰直筒托腰腹，大图案避开横条纹压宽肩胸"
+    },
+    {
+      "id": "C29",
+      "person": "宋慧乔 Song Hye-kyo",
+      "identity": "韩国女演员，轻熟温柔风代表",
+      "style_tags": [
+        "温柔风／氛围感",
+        "通勤／商务休闲 Business Casual"
+      ],
+      "group": "五、女性气质类",
+      "occasion": "影视剧造型、品牌代言、机场出行",
+      "source": "检索（头条黎贝卡的异想世界 / 腾讯新闻 / B 站 Dispatch / 360 娱乐）",
+      "formula": {
+        "outer": "系带羊毛大衣、风衣或粗花呢外套，垂感收腰",
+        "mid": "精细针织、衬衫或素 T，柔和不硬挺",
+        "bottom": "垂感针织长裙、阔腿裤或直筒半裙",
+        "shoe": "低跟靴、乐福或芭蕾平底鞋",
+        "accessory": "丝巾、小巧珠宝、质感托特包；配饰克制温柔",
+        "hair": "长直发披肩或低盘发，柔顺氛围感"
+      },
+      "palette": "黑、白、灰、驼、燕麦低饱和，顺色系为主，靠面料柔光出气质",
+      "silhouette": "收腰长款外套+垂感长裙，线条修长；腰带提腰线显腿长",
+      "takeaway": "温柔氛围感=系带羊毛大衣+垂感长裙/阔腿裤+低跟鞋；低饱和顺色+柔软面料，层次靠厚薄与明度，不用硬挺廓形与大面积亮色",
+      "anchor_brands": [
+        "MICHAA",
+        "FENDI",
+        "Chaumet",
+        "Isabel Marant",
+        "Max Mara"
+      ],
+      "fit_note": "宽厚上身外层选有垂感的收腰大衣留肩量，避开软塌针织贴腹；长裙/阔腿裤中高腰直筒托腰腹，腰线位置抬高显比例"
+    },
+    {
+      "id": "C30",
+      "person": "Bella Hadid 贝拉·哈迪德",
+      "identity": "美国超模，街拍与 Y2K 潮流代表",
+      "style_tags": [
+        "机能风 Techwear",
+        "街头风 Streetwear"
+      ],
+      "group": "三、街头潮流类",
+      "occasion": "街拍、秀场周边、日常出行",
+      "source": "检索（W Magazine / InStyle / GRAZIA / CelebMafia / The Zoe Report）",
+      "formula": {
+        "outer": "短款皮夹克/bomber、工装外套或机能薄壳，强肩线",
+        "mid": "紧身背心、baby tee 或素色打底",
+        "bottom": "工装 cargo 裤、直筒牛仔或低腰阔腿裤",
+        "shoe": "厚底靴/复古跑鞋/机能凉鞋",
+        "accessory": "墨镜、balaclava/冷帽、斜挎包、手套、金属配饰",
+        "hair": "贴头皮后梳发髻或湿发短发，利落"
+      },
+      "palette": "黑、卡其、棕、军绿中性色，麂皮/皮革/机能面料做质感；可小面积亮色点缀",
+      "silhouette": "短夹克提腰+宽松工装裤，上短下长；肩线强、裤腿直筒",
+      "takeaway": "机能工装=短款硬壳/皮夹克+紧身内搭+cargo 工装裤；实用口袋与金属细节是功能感来源，内搭务必合身，避免上下同时宽松",
+      "anchor_brands": [
+        "Balmain",
+        "Saint Laurent",
+        "adidas",
+        "Calvin Klein",
+        "Proenza Schouler"
+      ],
+      "fit_note": "宽厚体型短外套选肩线合身、落肩不超 2cm；工装裤中高腰直筒托腹不堆褶，内搭合身收住上身，避免全身垮松"
+    },
+    {
+      "id": "C31",
+      "person": "Emma Watson 艾玛·沃特森",
+      "identity": "英国演员，英伦学院与 90s 极简路线",
+      "style_tags": [
+        "复古／古着风 Vintage",
+        "学院风／预科生风 Preppy"
+      ],
+      "group": "四、复古怀旧类",
+      "occasion": "时装周街拍、品牌活动与日常",
+      "source": "检索（Glamour UK / Who What Wear / GRAZIA / VOGUE 时尚网）",
+      "formula": {
+        "outer": "粗花呢 blazer、卡其风衣或麂皮夹克",
+        "mid": "粗针织毛衣、白 T 或衬衫，叠穿自然",
+        "bottom": "迷你半裙、mom 牛仔或直筒丹宁",
+        "shoe": "乐福、slingback 低跟或复古运动鞋",
+        "accessory": "半身裙包、发饰、眼镜；配饰简洁学院感",
+        "hair": "自然中长发或利落短发，清爽书卷气"
+      },
+      "palette": "藏青、米、卡其、牛仔蓝、白；暖调复古，配色克制",
+      "silhouette": "合身规整，衬衫+针织+外套叠穿；短裙配乐福显青春",
+      "takeaway": "学院复古=粗花呢 blazer/风衣+针织毛衣+丹宁或半裙；花纹集中在外套面料，中层素色，书卷气靠叠穿与乐福/配饰，不必照搬超短裙长",
+      "anchor_brands": [
+        "Prada",
+        "Burberry",
+        "Reformation",
+        "Adidas",
+        "People Tree"
+      ],
+      "fit_note": "粗花呢有膨胀感，外层合身不宽松；背心/针织选薄款不勒腹，裙裤中高腰直筒托腰腹，短裙版本按本人身高调整长度"
+    },
+    {
+      "id": "C32",
+      "person": "Natalie Portman 娜塔莉·波特曼",
+      "identity": "好莱坞演员，《黑天鹅》芭蕾美学代表",
+      "style_tags": [
+        "芭蕾风 Balletcore"
+      ],
+      "group": "五、女性气质类",
+      "occasion": "影视造型、电影节与红毯",
+      "source": "检索（W Magazine / InStyle / Female Daily Editorial / LA Times）",
+      "formula": {
+        "outer": "针织开衫、短外套或纱质罩衫，柔感层叠",
+        "mid": "练功 leotard/缎面衬衫或紧身针织，贴合身形",
+        "bottom": "tutu 纱裙、毛绒迷你裙或芭蕾练功裤",
+        "shoe": "蝴蝶结 Mary Jane 猫跟鞋/芭蕾平底鞋",
+        "accessory": "羽毛头饰、细项链、暖腿套；配饰柔雅",
+        "hair": "发髻或利落 bob，露出颈肩线条"
+      },
+      "palette": "黑、白、象牙、灰粉；纱质与缎面柔光，配色干净",
+      "silhouette": "贴合上身+蓬感纱裙，肩颈线条舒展；低跟鞋保持轻盈",
+      "takeaway": "芭蕾风=缎面/针织+纱裙或毛绒迷你裙+蝴蝶结 Mary Jane；柔感层叠与发髻是关键，练功服式单品外穿需用开衫平衡，舞台 tutu 不直接照搬日常",
+      "anchor_brands": [
+        "Dior",
+        "Rodarte",
+        "Balenciaga",
+        "Givenchy",
+        "Giambattista Valli"
+      ],
+      "fit_note": "宽厚上身避免紧身高领贴颈，选方领/船领露颈；纱裙蓬量集中在腰以下，内搭合身不勒腹，鞋跟低矮保持日常可穿"
+    },
+    {
+      "id": "C33",
+      "person": "Alexa Chung 艾里珊·钟",
+      "identity": "英国模特 / 设计师，英伦 It-girl 与美式复古混搭",
+      "style_tags": [
+        "美式复古 Americana",
+        "英伦风 British"
+      ],
+      "group": "二、休闲日常类",
+      "occasion": "街拍、品牌活动与 It-girl 日常",
+      "source": "检索（E! Online / HOLA / Barbour 日本 / Chatelaine / NYLON）",
+      "formula": {
+        "outer": "oversize 皮夹克、丝绒/西装外套或灯芯绒夹克",
+        "mid": "素色 T、标语 tee 或藏青圆领针织，层叠自然",
+        "bottom": "高腰直筒牛仔、灯芯绒裤或半裙",
+        "shoe": "Mary Jane、乐福或复古靴",
+        "accessory": "大翻领、领巾、短袜、复古包袋；配饰带古着感",
+        "hair": "慵懒中长发或短发，略带凌乱"
+      },
+      "palette": "黑、藏青、棕、牛仔蓝、白；复古低饱和，一件古着感单品出彩",
+      "silhouette": "合身内搭+宽松外层，高腰直筒裤拉长比例；中性与女性化单品混搭",
+      "takeaway": "英伦美式复古=皮夹克/西装外套+素内搭+高腰直筒牛仔+Mary Jane；标语 tee、大翻领等古着细节加分，硬朗外套配柔感裙装平衡性别感",
+      "anchor_brands": [
+        "Madewell",
+        "Barbour",
+        "Reformation",
+        "Levi's",
+        "Loafer/Mary Jane 品牌"
+      ],
+      "fit_note": "宽厚上身皮夹克选落肩适中款；高腰直筒牛仔中腰托腹，内搭合身，避开上下同时宽松；大翻领不宜过大压肩"
+    },
+    {
+      "id": "C34",
+      "person": "Taylor Swift 泰勒·斯威夫特",
+      "identity": "美国歌手，乡村甜美与复古舞台路线",
+      "style_tags": [
+        "甜美风",
+        "美式复古 Americana"
+      ],
+      "group": "五、女性气质类",
+      "occasion": "舞台、颁奖礼、巡演与公开活动",
+      "source": "检索（腾讯网 / Harper's Bazaar SG / Billboard / Taylor Swift Style）",
+      "formula": {
+        "outer": "短款针织开衫、流苏外套或复古西装",
+        "mid": "蕾丝/荷叶边连衣裙、衬衫或修身针织",
+        "bottom": " sundress 长裙、A 字半裙或牛仔下装",
+        "shoe": "牛仔靴、玛丽珍或高跟靴",
+        "accessory": "choker、蝴蝶结、小巧包袋；配饰甜而不腻",
+        "hair": "金色卷发/马尾，青春甜美造型"
+      },
+      "palette": "浅蓝、白、粉、酒红、牛仔蓝；柔美配色，可带复古金属点缀",
+      "silhouette": "短上衣+高腰裙/裤提比例，A 字裙摆藏肉显青春",
+      "takeaway": "甜美复古=蕾丝/荷叶边连衣裙或短开衫+A 字半裙+牛仔靴；卷发红唇与蝴蝶结是风格符号，日常借鉴保留一件柔美单品，舞台流苏亮片不照搬通勤",
+      "anchor_brands": [
+        "Roberto Cavalli",
+        "Erdem",
+        "BCBG Max Azria",
+        "Reformation",
+        "Zara"
+      ],
+      "fit_note": "宽厚上身荷叶边避开大堆量领口，选小面积花边；高腰 A 字裙中腰托腹，短开衫合身不压身高，配色以柔色压阵"
+    },
+    {
+      "id": "C35",
+      "person": "Debbie Harry 黛比·哈利",
+      "identity": "Blondie 主唱，纽约朋克摇滚代表",
+      "style_tags": [
+        "朋克 Punk",
+        "摇滚风 Rock"
+      ],
+      "group": "六、个性前卫类",
+      "occasion": "舞台、70-80 年代街拍与红毯",
+      "source": "检索（W Magazine / Stylist / Dazed / VOGUE 时尚网 / Hollywood Life）",
+      "formula": {
+        "outer": "机车皮夹克、乐队 tee 外套或牛仔夹克",
+        "mid": "背心、条纹衫或紧身上衣，可露腰",
+        "bottom": "紧身皮裤/leggings、牛仔短裤或高腰牛仔裤",
+        "shoe": "高跟靴、马丁靴或复古平底鞋",
+        "accessory": "墨镜、领巾、徽章、手镯、短项链；金属摇滚配饰",
+        "hair": "铂金短发/凌乱炸毛，标志性朋克发型"
+      },
+      "palette": "黑为主，条纹、红、荧光点缀；皮革与金属做硬朗质感",
+      "silhouette": "修身贴合+硬挺皮夹克，上窄下紧；舞台可更夸张",
+      "takeaway": "朋克摇滚=机车皮夹克+背心/条纹+紧身裤或牛仔短裤+靴； attitude 靠皮夹克、墨镜与金属配饰，普通人借鉴保留一件硬朗外套，不照搬超紧身裤型与舞台浓妆",
+      "anchor_brands": [
+        "Coach",
+        "Stephen Sprouse",
+        "Levis",
+        "Martin Boots",
+        "Thrift 古着"
+      ],
+      "fit_note": "宽厚体型不照搬超紧身皮裤；皮夹克选肩线合身款，内搭合身收住上身，裤装改直筒微锥托腹，金属配饰选细款避免压颈"
+    },
+    {
+      "id": "C36",
+      "person": "刘亦菲 Liu Yifei",
+      "identity": "中国女演员，东方美学与新中式代表",
+      "style_tags": [
+        "新中式／国风"
+      ],
+      "group": "七、文化民族类",
+      "occasion": "封面大片、品牌活动、红毯与影视造型",
+      "source": "检索（微博 / 中华网 / 凤凰网 / 头条娱乐）",
+      "formula": {
+        "outer": "刺绣新中式礼服、改良旗袍外搭或东方剪裁大衣",
+        "mid": "立领上衣、素色针织或丝质内搭，线条含蓄",
+        "bottom": "旗袍裙、改良马面裙或垂感直筒长裙",
+        "shoe": "缎面平底鞋、低跟绣花鞋或短靴",
+        "accessory": "玉石/珍珠珠宝、盘发、流苏耳饰；配饰雅致克制",
+        "hair": "经典盘发或低发髻，展露肩颈线条"
+      },
+      "palette": "素白、墨黑、黛绿、酒红、暖棕；暗纹刺绣与水墨花卉，低饱和东方配色",
+      "silhouette": "收腰修长，立领盘扣+及踝/膝下裙长；线条含蓄舒展",
+      "takeaway": "新中式=立领盘扣旗袍/改良长裙+素色内搭+东方珠宝；暗纹刺绣集中在单件，盘发与仪态成风格，不堆砌龙凤大图案，日常选素色改良款",
+      "anchor_brands": [
+        "Louis Vuitton",
+        "BVLGARI",
+        "Georges Hobeika",
+        "Elie Saab",
+        "国内高定旗袍品牌"
+      ],
+      "fit_note": "宽厚上身立领选微露颈的 V 型/小立领，避免高领封颈；旗袍/长裙中高腰收腰不勒腹，外层有骨架面料撑住肩线"
+    },
+    {
+      "id": "C37",
+      "person": "Kristen Stewart 克里斯汀·斯图尔特",
+      "identity": "好莱坞演员，中性 tomboy 风格代表",
+      "style_tags": [
+        "中性风 Genderless",
+        "正装／礼服 Formal"
+      ],
+      "group": "六、个性前卫类",
+      "occasion": "红毯、电影节、日常街拍",
+      "source": "检索（Harper's Bazaar SG / Teen Vogue / W Magazine / InStyle / 凤凰网）",
+      "formula": {
+        "outer": "男士风西装/短款 tuxedo、皮夹克或粗花呢套装",
+        "mid": "敞领白衬衫、素 T 或不穿内搭层叠，简洁硬朗",
+        "bottom": "西装阔腿裤、短裤或紧身牛仔，裤装为主",
+        "shoe": "尖头皮鞋/泵鞋、短靴或运动鞋",
+        "accessory": "细领带、金属项链、腰带；配饰中性克制",
+        "hair": "pixie 短发或湿感后梳，利落英气"
+      },
+      "palette": "黑、白、灰、藏青中性色；一套纯色或黑白对比，不用柔粉碎花",
+      "silhouette": "肩线利落、裤装直筒或阔腿；西装收腰但不柔美，雌雄同体剪裁",
+      "takeaway": "中性风=男士风西装/皮夹克+裤装+短发；硬朗肩线与利落裤型是骨架，领带/项链做小面积点缀，日常照搬保留西装框架，不必照搬超短裤与无内搭造型",
+      "anchor_brands": [
+        "Chanel",
+        "Sandro",
+        "Saint Laurent",
+        "Converse",
+        "Vivienne Westwood"
+      ],
+      "fit_note": "宽厚体型选平肩适中西装，避开夸张宽垫肩；裤装中高腰直筒/阔腿托腰腹，衬衫领口留白显脖颈修长，内搭合身不臃肿"
+    },
+    {
+      "id": "C38",
+      "person": "Zendaya 赞达亚",
+      "identity": "好莱坞演员 / 歌手，红毯主题化造型代表",
+      "style_tags": [
+        "民族风",
+        "正装／礼服 Formal"
+      ],
+      "group": "七、文化民族类",
+      "occasion": "红毯、电影宣传巡演、Met Gala 等大型活动",
+      "source": "检索（Entertainment Weekly / InStyle / ELLE Australia / THR / W Magazine）",
+      "formula": {
+        "outer": "雕塑感高定礼服、披肩式外套或结构化西装",
+        "mid": "合身胸衣/礼服上身，线条利落",
+        "bottom": "垂坠/蓬感礼服长裙或雕塑感半裙",
+        "shoe": "角斗士凉鞋、尖头礼服鞋或高跟靴",
+        "accessory": "头饰、钻石 choker、雕塑感珠宝；配饰随主题统一",
+        "hair": "长发盘束或湿感 bob，搭配头饰主题"
+      },
+      "palette": "白、黑、金属色为主，可按希腊/异域主题加入垂坠面料与暖调；一套主题统一",
+      "silhouette": "雕塑感廓形+垂坠长裙，肩颈与腰线突出；主题化全套成型",
+      "takeaway": "红毯民族主题=高定雕塑礼服+头饰/choker+成套珠宝；造型围绕电影/文化主题统一，普通人借鉴取垂坠面料与配色，不照搬舞台夸张结构与高定礼服",
+      "anchor_brands": [
+        "Schiaparelli",
+        "Armani Privé",
+        "Maison Margiela",
+        "Givenchy",
+        "Prada"
+      ],
+      "fit_note": "宽厚上身雕塑感外套选肩线合身款；礼服上身避开紧身勒腹，长裙中高腰垂顺托腰腹，领口露颈拉长线条，配饰集中在颈肩一件"
+    },
+    {
+      "id": "C39",
+      "person": "Cate Blanchett 凯特·布兰切特",
+      "identity": "澳大利亚演员，老钱剪裁与西装女王",
+      "style_tags": [
+        "正装／礼服 Formal",
+        "老钱风 Old Money"
+      ],
+      "group": "八、场合功能类",
+      "occasion": "颁奖礼、红毯、品牌秀场头排",
+      "source": "检索（W Magazine / Red Carpet Fashion Awards / Harper's Bazaar SG / Vogue / theFashionSpot）",
+      "formula": {
+        "outer": "强肩线剪裁西装、天鹅绒套装或结构礼服外套",
+        "mid": "缎面衬衫、透视薄纱或素色内搭，深 V 领口",
+        "bottom": "垂感阔腿西裤或及膝中长裙",
+        "shoe": "尖头泵鞋、低跟礼服鞋",
+        "accessory": "珠宝、腕表、简洁腰带；配饰克制有分量",
+        "hair": "利落短发或侧分，整洁低光泽"
+      },
+      "palette": "黑、红、藏青、灰、驼；纯色干净，靠面料垂坠与剪裁显贵",
+      "silhouette": "强肩+收腰+垂顺阔腿裤，挺拔修长；西装可正装可晚宴",
+      "takeaway": "老钱正装=强肩剪裁西装+素内搭+垂感阔腿裤/中长裙；好面料与利落肩线是关键，一件珠宝提亮，不追潮流 Logo，套装可反复重穿变换内搭",
+      "anchor_brands": [
+        "Armani Privé",
+        "Lanvin",
+        "Loewe",
+        "Gucci",
+        "Louis Vuitton"
+      ],
+      "fit_note": "宽厚肩胸选垫肩适中的合身西装，深 V 领口留余量；阔腿裤中高腰垂顺托腹，面料选挺括有骨架，避免软塌贴身"
+    },
+    {
+      "id": "C40",
+      "person": "Brigitte Bardot 碧姬·芭铎",
+      "identity": "法国演员，里维埃拉法式度假风鼻祖",
+      "style_tags": [
+        "度假／海岛风 Resort",
+        "法式优雅 French Chic"
+      ],
+      "group": "八、场合功能类",
+      "occasion": "海滩度假、海滨小镇街拍、日常休闲",
+      "source": "检索（Allure / Who What Wear / ELLE / Oh So Delightful / Sporting Road）",
+      "formula": {
+        "outer": "露肩/一字肩上衣、轻薄罩衫或短款牛仔外套",
+        "mid": "碎花/格子吊带裙、条纹海魂衫或贴身背心",
+        "bottom": "高腰 A 字 sundress、capri 七分裤或裹身裙",
+        "shoe": "芭蕾平底鞋、草编凉鞋或 espadrille",
+        "accessory": "丝巾、宽檐帽、猫眼墨镜；配饰休闲法式",
+        "hair": "蓬松卷发/窗帘刘海，慵懒度假感"
+      },
+      "palette": "白、蓝条纹、碎花、粉蓝与大地色；清爽地中海配色，低饱和柔美",
+      "silhouette": "高腰 A 字裙摆+露肩上衣，腰线抬高；轻盈不厚重",
+      "takeaway": "海岛度假=高腰碎花/格子 sundress+露肩上衣+草编凉鞋；海魂条纹与丝巾是法式符号，面料轻薄垂顺，保暖款需另搭外层，度假裙长度按身高调整",
+      "anchor_brands": [
+        "法式基础款",
+        "Levi's",
+        "Espadrille 品牌",
+        "Rouje",
+        "Reformation"
+      ],
+      "fit_note": "宽厚上身露肩选小面积船领/一字肩，避免大领口横向压宽；高腰裙裤中腰托腹，外搭轻薄罩衫留肩量，面料垂顺不软塌贴腹"
+    }
+  ]
+}

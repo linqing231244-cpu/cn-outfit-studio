@@ -1,0 +1,13 @@
+interface:
+  display_name: 私人穿搭师 V9.0 融合版
+  short_description: 从四类全球自编榜主选有设计差异的款式，另核单品扩展榜、本人原貌、发型与预算。
+  default_prompt: 用 $cn-outfit-stylist 根据我本人的原照和档案做一套自由混搭，配好发型，列出品牌和预算。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,124 @@
+{
+  "cross_style": true,
+  "status": "搭配建议，非热门排名",
+  "custom": "主辅点缀可覆盖，用户指定优先。色偏明显时不推断冷暖肤色。",
+  "records": [
+    {
+      "id": "C01",
+      "name": "冷调极简",
+      "main": "炭灰",
+      "secondary": "黑色",
+      "accent": "米白",
+      "seasons": "四季",
+      "skin_check": "米白提亮领口，炭灰可下移"
+    },
+    {
+      "id": "C02",
+      "name": "暖调极简",
+      "main": "燕麦",
+      "secondary": "咖啡",
+      "accent": "奶白",
+      "seasons": "秋冬",
+      "skin_check": "奶白隔开过近肤色的燕麦"
+    },
+    {
+      "id": "C03",
+      "name": "复古牛仔",
+      "main": "靛蓝",
+      "secondary": "灰色",
+      "accent": "酒红",
+      "seasons": "春秋",
+      "skin_check": "酒红先小面积试在下装"
+    },
+    {
+      "id": "C04",
+      "name": "都市机能",
+      "main": "深灰",
+      "secondary": "橄榄绿",
+      "accent": "黑色",
+      "seasons": "春秋冬",
+      "skin_check": "偏黄灯光下核橄榄绿反光"
+    },
+    {
+      "id": "C05",
+      "name": "意式静奢",
+      "main": "驼色",
+      "secondary": "奶白",
+      "accent": "深咖",
+      "seasons": "秋冬",
+      "skin_check": "驼色压暗时以奶白靠脸"
+    },
+    {
+      "id": "C06",
+      "name": "英伦传承",
+      "main": "深棕",
+      "secondary": "墨绿",
+      "accent": "酒红",
+      "seasons": "秋冬",
+      "skin_check": "深色叠穿留领口呼吸感"
+    },
+    {
+      "id": "C07",
+      "name": "松弛静奢",
+      "main": "燕麦",
+      "secondary": "暖灰",
+      "accent": "米白",
+      "seasons": "四季",
+      "skin_check": "暖灰显暗时换米白内层"
+    },
+    {
+      "id": "C08",
+      "name": "都市老钱",
+      "main": "藏蓝",
+      "secondary": "炭灰",
+      "accent": "奶白",
+      "seasons": "四季",
+      "skin_check": "奶白衬衫领分隔深色"
+    },
+    {
+      "id": "C09",
+      "name": "冬日暖奢",
+      "main": "咖啡",
+      "secondary": "卡其",
+      "accent": "深棕",
+      "seasons": "冬",
+      "skin_check": "卡其近脸先核明度差"
+    },
+    {
+      "id": "C10",
+      "name": "低饱和多巴胺",
+      "main": "浅灰",
+      "secondary": "雾蓝",
+      "accent": "柔粉",
+      "seasons": "春夏",
+      "skin_check": "柔粉可移至配饰"
+    },
+    {
+      "id": "C11",
+      "name": "繁荣主义",
+      "main": "波尔多红",
+      "secondary": "深棕",
+      "accent": "金色",
+      "seasons": "秋冬",
+      "skin_check": "金属反光避开脸部"
+    },
+    {
+      "id": "C12",
+      "name": "柔光渐变",
+      "main": "奶白",
+      "secondary": "浅燕麦",
+      "accent": "暖灰",
+      "seasons": "四季",
+      "skin_check": "核肤色与浅领口边界"
+    },
+    {
+      "id": "C13",
+      "name": "同色系渐变",
+      "main": "浅灰",
+      "secondary": "中灰",
+      "accent": "炭灰",
+      "seasons": "四季",
+      "skin_check": "靠脸灰阶依自然光调整"
+    }
+  ]
+}

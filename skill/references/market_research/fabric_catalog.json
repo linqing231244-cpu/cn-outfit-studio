@@ -1,0 +1,335 @@
+{
+  "note": "属性为典型选型提示，非实测。具体SKU只填官方或成分标证实的成分，另记外观与营销描述。",
+  "records": [
+    {
+      "name": "羊绒",
+      "actual_composition": null,
+      "composition_check": "山羊绒比例查标",
+      "visual": "细腻微绒",
+      "drape": "柔垂",
+      "thickness": "薄至厚",
+      "warmth": "较高",
+      "breathability": "中",
+      "seasons": "秋冬",
+      "styles": [
+        11,
+        12
+      ],
+      "items": [
+        "针织衫",
+        "开衫"
+      ],
+      "body": "腹部避免紧罗纹",
+      "qc": "羊绒触感不能证实羊绒",
+      "marketing_claim": null
+    },
+    {
+      "name": "美利奴羊毛",
+      "actual_composition": null,
+      "composition_check": "羊毛比例及美利奴来源查证",
+      "visual": "细密低光",
+      "drape": "柔垂",
+      "thickness": "薄至厚",
+      "warmth": "中至高",
+      "breathability": "较好",
+      "seasons": "春秋冬",
+      "styles": [
+        11,
+        14
+      ],
+      "items": [
+        "打底",
+        "针织衫"
+      ],
+      "body": "贴身层预留胸背余量",
+      "qc": "羊毛标签不单证品种",
+      "marketing_claim": null
+    },
+    {
+      "name": "法兰绒",
+      "actual_composition": null,
+      "composition_check": "棉毛及混纺皆可",
+      "visual": "细绒雾面",
+      "drape": "中垂",
+      "thickness": "中厚",
+      "warmth": "中",
+      "breathability": "中",
+      "seasons": "秋冬",
+      "styles": [
+        11,
+        40
+      ],
+      "items": [
+        "长裤",
+        "衬衫"
+      ],
+      "body": "厚绒避免腰头叠褶",
+      "qc": "核起毛面及纤维",
+      "marketing_claim": null
+    },
+    {
+      "name": "粗花呢",
+      "actual_composition": null,
+      "composition_check": "核羊毛和混纺比例",
+      "visual": "颗粒交织",
+      "drape": "挺",
+      "thickness": "中厚",
+      "warmth": "较高",
+      "breathability": "中",
+      "seasons": "秋冬",
+      "styles": [
+        11,
+        40
+      ],
+      "items": [
+        "西装",
+        "外套"
+      ],
+      "body": "宽肩慎厚垫肩",
+      "qc": "核纹路与拼缝",
+      "marketing_claim": null
+    },
+    {
+      "name": "麂皮",
+      "actual_composition": null,
+      "composition_check": "分真皮绒面和仿材",
+      "visual": "短绒方向变色",
+      "drape": "中挺",
+      "thickness": "中厚",
+      "warmth": "中",
+      "breathability": "依底材",
+      "seasons": "春秋冬",
+      "styles": [
+        11,
+        21
+      ],
+      "items": [
+        "夹克",
+        "鞋"
+      ],
+      "body": "厚版避腹部贴袋",
+      "qc": "仿麂皮不得判真皮，核皮种与防水说明",
+      "marketing_claim": null
+    },
+    {
+      "name": "灯芯绒",
+      "actual_composition": null,
+      "composition_check": "核棉及化纤比例",
+      "visual": "纵向绒条",
+      "drape": "中挺",
+      "thickness": "中厚",
+      "warmth": "中",
+      "breathability": "中",
+      "seasons": "秋冬",
+      "styles": [
+        14,
+        11
+      ],
+      "items": [
+        "长裤",
+        "夹克"
+      ],
+      "body": "粗条显量，按腿围选条宽",
+      "qc": "核条宽和绒向",
+      "marketing_claim": null
+    },
+    {
+      "name": "丝绒",
+      "actual_composition": null,
+      "composition_check": "核丝棉或化纤",
+      "visual": "绒面反光",
+      "drape": "柔垂",
+      "thickness": "中",
+      "warmth": "中",
+      "breathability": "依底布",
+      "seasons": "秋冬",
+      "styles": [
+        2,
+        47
+      ],
+      "items": [
+        "礼服",
+        "外套"
+      ],
+      "body": "亮面避膨胀区",
+      "qc": "丝绒不等于真丝",
+      "marketing_claim": null
+    },
+    {
+      "name": "莱赛尔",
+      "actual_composition": null,
+      "composition_check": "核莱赛尔纤维含量",
+      "visual": "柔滑微光",
+      "drape": "强",
+      "thickness": "薄中",
+      "warmth": "低至中",
+      "breathability": "较好",
+      "seasons": "春夏秋",
+      "styles": [
+        14,
+        37
+      ],
+      "items": [
+        "衬衫",
+        "阔腿裤"
+      ],
+      "body": "薄料防贴腹",
+      "qc": "核混纺及湿态",
+      "marketing_claim": null
+    },
+    {
+      "name": "亚麻",
+      "actual_composition": null,
+      "composition_check": "核亚麻百分比",
+      "visual": "麻节干爽",
+      "drape": "中挺",
+      "thickness": "薄中",
+      "warmth": "低",
+      "breathability": "较好",
+      "seasons": "春夏",
+      "styles": [
+        11,
+        62
+      ],
+      "items": [
+        "衬衫",
+        "西裤"
+      ],
+      "body": "留坐姿余量",
+      "qc": "核透光与缩水",
+      "marketing_claim": null
+    },
+    {
+      "name": "亚麻混纺",
+      "actual_composition": null,
+      "composition_check": "逐项核麻棉等比例",
+      "visual": "自然微皱",
+      "drape": "依混纺",
+      "thickness": "薄中",
+      "warmth": "低至中",
+      "breathability": "依密度",
+      "seasons": "春夏秋",
+      "styles": [
+        14,
+        11
+      ],
+      "items": [
+        "裤",
+        "西装"
+      ],
+      "body": "垂感与支撑平衡",
+      "qc": "麻感不可作麻含量",
+      "marketing_claim": null
+    },
+    {
+      "name": "重磅棉",
+      "actual_composition": null,
+      "composition_check": "核棉比例及克重",
+      "visual": "密实",
+      "drape": "哑挺",
+      "thickness": "中厚",
+      "warmth": "中",
+      "breathability": "依密度",
+      "seasons": "春秋",
+      "styles": [
+        14,
+        41
+      ],
+      "items": [
+        "T恤",
+        "卫衣"
+      ],
+      "body": "胸厚避免硬撑",
+      "qc": "核每平方米克重",
+      "marketing_claim": null
+    },
+    {
+      "name": "功能软壳",
+      "actual_composition": null,
+      "composition_check": "核面层膜层及里料",
+      "visual": "平滑技术纹",
+      "drape": "挺",
+      "thickness": "薄至厚",
+      "warmth": "依里层",
+      "breathability": "依膜层",
+      "seasons": "四季",
+      "styles": [
+        10,
+        33
+      ],
+      "items": [
+        "夹克",
+        "长裤"
+      ],
+      "body": "核肘膝活动量",
+      "qc": "防泼水非防水，性能须有依据",
+      "marketing_claim": null
+    },
+    {
+      "name": "尼龙",
+      "actual_composition": null,
+      "composition_check": "核锦纶含量",
+      "visual": "哑光或亮面",
+      "drape": "依组织",
+      "thickness": "薄至厚",
+      "warmth": "依填充",
+      "breathability": "依涂层",
+      "seasons": "四季",
+      "styles": [
+        10,
+        14
+      ],
+      "items": [
+        "风衣",
+        "轻裤"
+      ],
+      "body": "反光避免集中胸腹",
+      "qc": "尼龙不保证防雨",
+      "marketing_claim": null
+    },
+    {
+      "name": "提花",
+      "actual_composition": null,
+      "composition_check": "织造工艺需核纤维",
+      "visual": "织纹凹凸",
+      "drape": "依组织",
+      "thickness": "薄至厚",
+      "warmth": "依底布",
+      "breathability": "依组织",
+      "seasons": "四季",
+      "styles": [
+        3,
+        21
+      ],
+      "items": [
+        "开衫",
+        "裙装"
+      ],
+      "body": "图案位置避体积峰值",
+      "qc": "分清印花刺绣与织纹",
+      "marketing_claim": null
+    },
+    {
+      "name": "牛仔布",
+      "actual_composition": null,
+      "composition_check": "核棉与弹性纤维",
+      "visual": "斜纹洗水",
+      "drape": "中挺至挺",
+      "thickness": "薄至厚",
+      "warmth": "中",
+      "breathability": "依密度",
+      "seasons": "四季",
+      "styles": [
+        14,
+        4
+      ],
+      "items": [
+        "夹克",
+        "牛仔裤"
+      ],
+      "body": "核腰臀与大腿松量",
+      "qc": "核洗水色与克重",
+      "marketing_claim": null
+    }
+  ]
+}
