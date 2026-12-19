@@ -68,7 +68,7 @@ def plan():
             429: '模型请求达到速率限制，请稍后重试。',
             400: '模型服务拒绝了请求参数，请联系管理员查看错误分类。'
         }
-        quota = exc.code in ('insufficient_quota', 'billing_hard_limit_reached')
+        quota = exc.code in ('insufficient_quota', 'billing_hard_limit_reached', 'credit_balance_exhausted')
         message = 'OpenAI 报告该项目的 API 可用额度不足，请检查项目账单和用量限制。' if quota else messages.get(status, '模型服务暂时无法处理请求。')
         app.logger.warning('plan upstream status=%s code=%s', status, exc.code if isinstance(exc.code, str) and exc.code.isidentifier() else 'unknown')
         return jsonify(error=message), 503 if status == 429 else 502
