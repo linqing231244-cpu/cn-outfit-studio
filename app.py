@@ -3,7 +3,7 @@ from pathlib import Path
 from flask import Flask, request, jsonify, render_template_string
 from flask import send_from_directory
 from skill.scripts.choices import catalog, resolve
-from openai import OpenAI
+from openai import OpenAI, APIConnectionError, APIStatusError, APITimeoutError
 app=Flask(__name__)
 app.config['MAX_CONTENT_LENGTH']=12*1024*1024
 ROOT=Path(__file__).parent/'skill'
@@ -53,6 +53,25 @@ def plan():
     data=base64.b64encode(raw).decode()
     profile={k:request.form.get(k,'')[:200] for k in ('city','gender','height','weight','budget','season','style')}
     try:
-        result=OpenAI(timeout=90,max_retries=0).responses.create(model=os.getenv('TEXT_MODEL','gpt-4.1-mini'),instructions=RULES+'\n本接口仅进行初步方案研究，不执行商品核验、生图或终审。不得声称已通过，未知字段明确标注，禁止编造商品链接。',input=[{'role':'user','content':[{'type':'input_text','text':json.dumps(profile,ensure_ascii=False)},{'type':'input_image','image_url':f'data:{photo.mimetype};base64,{data}'}]}],store=False)
+        result=OpenAI(api_key=os.environ['OPENAI_API_KEY'].strip(),timeout=90,max_retries=0).responses.create(model=os.getenv('TEXT_MODEL','gpt-4.1-mini'),instructions=RULES+'\n本接口仅进行初步方案研究，不执行商品核验、生图或终审。不得声称已通过，未知字段明确标注，禁止编造商品链接。',input=[{'role':'user','content':[{'type':'input_text','text':json.dumps(profile,ensure_ascii=False)},{'type':'input_image','image_url':f'data:{photo.mimetype};base64,{data}'}]}],store=False)
         return jsonify(plan=result.output_text,status='pending_verification')
-    except Exception: return jsonify(error='模型请求失败，请检查服务配置与额度'),502
+    except APITimeoutError:
+        return jsonify(error='模型响应超时，请稍后重试。'), 504
+    except APIConnectionError:
+        return jsonify(error='后端连接模型服务失败，请稍后重试。'), 503
+    except APIStatusError as exc:
+        status = exc.status_code
+        messages = {
+            401: 'OpenAI 拒绝了 API 密钥，请在 Render 更新 OPENAI_API_KEY。',
+            403: 'OpenAI 拒绝了当前项目的访问，请检查项目权限和服务可用区域。',
+            404: '当前项目无法访问所配置的模型，请检查 TEXT_MODEL。',
+            429: '模型请求达到速率限制，请稍后重试。',
+            400: '模型服务拒绝了请求参数，请联系管理员查看错误分类。'
+        }
+        quota = exc.code in ('insufficient_quota', 'billing_hard_limit_reached')
+        message = 'OpenAI 报告该项目的 API 可用额度不足，请检查项目账单和用量限制。' if quota else messages.get(status, '模型服务暂时无法处理请求。')
+        app.logger.warning('plan upstream status=%s code=%s', status, exc.code if isinstance(exc.code, str) and exc.code.isidentifier() else 'unknown')
+        return jsonify(error=message), 503 if status == 429 else 502
+    except Exception as exc:
+        app.logger.error('plan failure type=%s', type(exc).__name__)
+        return jsonify(error='后端处理模型响应失败，请联系管理员查看日志。'), 502
